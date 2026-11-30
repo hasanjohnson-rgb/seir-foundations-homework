@@ -1,0 +1,378 @@
+Question 1: Convert 21 and 23 to binary.
+
+21 = 16 + 4 + 1
+Binary: 00010101
+
+23 = 16 + 4 + 2 + 1
+Binary: 00010111
+
+First attempt: Correct
+
+Question 2: Identify the tier and AZ for 10.20.12.50.
+
+First attempt: Unsure.
+
+Fixed:
+The third octet is 12.
+According to the Balerica addressing standard,
+12 identifies the Private 1 application tier
+in Availability Zone B.
+
+Answer: Private 1, AZ B.
+
+Question 3: Calculate the mask, total addresses,
+and AWS assignable addresses for /26.
+
+First attempt: Unsure.
+
+Fixed:
+Network bits = 26
+Host bits = 32 - 26 = 6
+
+Binary subnet mask:
+11111111.11111111.11111111.11000000
+
+128 + 64 = 192
+
+Subnet mask: 255.255.255.192
+Total addresses: 2^6 = 64
+AWS assignable addresses: 64 - 5 = 59
+
+Question 4: Does 10.20.13.0/24 overlap
+10.20.0.0/20?
+
+First attempt: No.
+
+Fixed:
+Host bits = 32 - 20 = 12
+Total addresses = 2^12 = 4096
+Subnet mask = 255.255.240.0
+Third-octet block size = 256 - 240 = 16
+
+Network range:
+10.20.0.0 through 10.20.15.255
+
+Since 13 falls between 0 and 15,
+the smaller subnet overlaps the larger network.
+
+Answer: Yes.
+
+Question 5: Are 172.31.255.254 and 172.32.0.1
+private according to RFC 1918?
+
+172.31.255.254 = Private
+172.32.0.1 = Public
+
+The RFC 1918 private range extends from
+172.16.0.0 through 172.31.255.255.
+
+First attempt: Correct.
+
+Question 6: Why can an EC2 instance in a public
+subnet connect to a private Aurora database
+without a NAT Gateway?
+
+Both resources are inside the same VPC and
+can communicate using their private IP addresses
+through the local route, provided security groups
+and network ACLs permit communication.
+
+A NAT Gateway is not required because the
+traffic does not need to leave the VPC.
+
+First attempt: Correct.
+
+Question 7: Divide 10.20.50.0/24 into four /26 subnets.
+
+First attempt: Unsure.
+
+Fixed:
+Original network = 2^8 = 256 addresses
+New subnet size = 2^6 = 64 addresses
+256 / 64 = 4 subnets
+
+Starting addresses:
+0
+0 + 64 = 64
+64 + 64 = 128
+128 + 64 = 192
+
+Subnet 1: 10.20.50.0/26
+Subnet 2: 10.20.50.64/26
+Subnet 3: 10.20.50.128/26
+Subnet 4: 10.20.50.192/26
+
+Each subnet contains 64 total addresses
+and 59 AWS assignable addresses.
+
+Question 8: Convert 192 to eight-bit binary.
+
+192 = 128 + 64
+Binary: 11000000
+
+First attempt: Correct.
+
+Question 9: Convert 00101101 into decimal.
+
+First attempt: 0.0.32.08401
+
+Fixed:
+32 + 8 + 4 + 1 = 45
+
+Answer: 45
+
+Question 10: How many total and AWS assignable
+IP addresses does a /28 subnet contain?
+
+First attempt: 1
+
+Fixed:
+Host bits = 32 - 28 = 4
+Total addresses = 2^4 = 16
+AWS assignable addresses = 16 - 5 = 11
+
+Answer:
+Total addresses: 16
+AWS assignable addresses: 11
+
+Question 11: Identify the address range of 10.0.0.0/8
+and determine which addresses are private.
+
+First attempt:
+1. 00.00.00.00
+2. 255.255.255.255
+3. Unsure
+4. Unsure
+
+Fixed:
+The /8 prefix means the first octet remains 10.
+The remaining three octets range from 0 to 255.
+
+First address: 10.0.0.0
+Last address: 10.255.255.255
+
+10.255.255.254 is private because it falls
+within the RFC 1918 private address range.
+
+11.0.0.1 is not private because it falls
+outside the RFC 1918 private address ranges.
+
+Question 12: Convert a /20 subnet mask into
+binary and dotted-decimal notation.
+
+First attempt: Unsure.
+
+Fixed:
+8 + 8 + 4 = 20 network bits
+32 - 20 = 12 host bits
+
+Third octet:
+128 + 64 + 32 + 16 = 240
+
+Binary subnet mask:
+11111111.11111111.11110000.00000000
+
+Dotted-decimal subnet mask:
+255.255.240.0
+
+Question 13: An instance has the address
+10.20.37.200/22. Determine the network address,
+last address, AWS usable range, and usable count.
+
+First attempt:
+Correct starting third octet: 36
+Incorrect ending fourth octet: 20
+Correct total addresses: 1024
+Correct AWS usable count: 1019
+
+Fixed:
+Subnet mask = 255.255.252.0
+Block size = 256 - 252 = 4
+Third-octet range = 36 through 39
+Host bits = 32 - 22 = 10
+Total addresses = 2^10 = 1024
+AWS usable addresses = 1024 - 5 = 1019
+
+Network address: 10.20.36.0/22
+Last address: 10.20.39.255
+AWS usable range: 10.20.36.4 - 10.20.39.254
+AWS usable count: 1019
+
+Question 14: Determine which proposed subnets
+are valid within VPC 10.84.0.0/16.
+
+A: 10.84.4.0/22 - Valid.
+4 is a multiple of 4.
+
+B: 10.84.6.0/23 - Valid.
+6 is a multiple of 2.
+
+C: 10.84.5.0/23 - Invalid.
+5 is not a multiple of 2.
+
+D: 10.85.0.0/24 - Invalid.
+10.85 is outside the VPC address range.
+
+Overlap:
+A covers 10.84.4.0 through 10.84.7.255.
+B covers 10.84.6.0 through 10.84.7.255.
+Therefore, A and B overlap.
+
+First attempt: Corrected during guided practice.
+Initial responses included a typing error
+and a misunderstanding of the question.
+
+First attempt: /24
+Misinterpreted "at least 500" as "at most 500."
+
+Question 16: Split 10.84.10.0/24 into eight
+equal subnets.
+
+Total original addresses = 256
+Addresses per subnet = 256 / 8 = 32
+
+8 = 2^3
+Borrow 3 network bits.
+New prefix = 24 + 3 = /27
+
+Subnet 1: 10.84.10.0/27
+Subnet 2: 10.84.10.32/27
+Subnet 3: 10.84.10.64/27
+Subnet 4: 10.84.10.96/27
+Subnet 5: 10.84.10.128/27
+Subnet 6: 10.84.10.160/27
+Subnet 7: 10.84.10.192/27
+Subnet 8: 10.84.10.224/27
+
+First attempt: Correct with guided steps.
+
+Question 17: Given the subnet mask 255.255.255.224,
+determine the CIDR prefix, total addresses,
+and AWS usable addresses.
+
+First attempt:
+Binary conversion: 11000000 (incorrect)
+CIDR prefix: /27 (correct)
+Total addresses: 32 (correct)
+AWS usable addresses: 27 (correct)
+
+Fixed:
+224 = 128 + 64 + 32
+Binary: 11100000
+
+Full binary subnet mask:
+11111111.11111111.11111111.11100000
+
+Network bits = 8 + 8 + 8 + 3 = 27
+Host bits = 32 - 27 = 5
+Total addresses = 2^5 = 32
+AWS usable addresses = 32 - 5 = 27
+
+CIDR prefix: /27
+Total addresses: 32
+AWS usable addresses: 27
+
+Question 18: Design nine subnets within
+VPC 10.50.0.0/16.
+
+First attempt:
+Public subnet size: /24 (correct)
+Private subnet size: /22 (correct)
+Second private subnet boundary: 5 (incorrect)
+
+Fixed:
+A /22 subnet must begin on a multiple of 4.
+
+Public subnet calculations:
+2^8 = 256 total addresses
+256 - 5 = 251 AWS usable addresses
+
+Private subnet calculations:
+2^10 = 1024 total addresses
+1024 - 5 = 1019 AWS usable addresses
+
+Public A: 10.50.1.0/24
+Public B: 10.50.2.0/24
+Public C: 10.50.3.0/24
+
+Private 1A: 10.50.4.0/22
+Private 1B: 10.50.8.0/22
+Private 1C: 10.50.12.0/22
+
+Private 2A: 10.50.16.0/22
+Private 2B: 10.50.20.0/22
+Private 2C: 10.50.24.0/22
+
+The public subnets occupy third-octet values
+1 through 3.
+
+The private subnets occupy third-octet ranges
+4-7, 8-11, 12-15, 16-19, 20-23, and 24-27.
+
+All nine subnets meet the minimum address
+requirements and have no overlapping addresses.
+
+Design completed with guided assistance.
+
+Question 19: Which way does the packet go?
+
+First attempt:
+A. 10.20.22.81 - Local (correct)
+B. 10.30.4.4 - VPC peering (correct)
+C. 8.8.8.8 - Internet Gateway (correct)
+D. 10.99.0.5 - VPC peering (incorrect)
+
+Fixed:
+A. 10.20.22.81 uses the local route.
+B. 10.30.4.4 uses the VPC peering connection.
+C. 8.8.8.8 uses the Internet Gateway.
+D. 10.99.0.5 matches the default route
+   to the Internet Gateway.
+
+However, 10.99.0.5 is a private IP address
+and cannot be reached through the public internet.
+
+Longest Prefix Match:
+The /16 local route is more specific than
+the /0 default route, so it takes priority
+when both routes match the destination.
+
+Question 20: Determine which VPC CIDRs do not
+overlap the office network 10.0.0.0/12.
+
+First attempt:
+A. Safe (correct, after clarification)
+B. Unsafe (correct)
+C. Unsafe (correct)
+D. Unsafe (incorrect)
+
+Fixed:
+The office network occupies second-octet
+values 0 through 15.
+
+Binary proof:
+
+Office: 0 = 00000000
+First four bits: 0000
+
+A. 10.20.0.0/16
+20 = 00010100
+First four bits: 0001
+Safe - no overlap.
+
+B. 10.8.0.0/16
+8 = 00001000
+First four bits: 0000
+Unsafe - overlaps.
+
+C. 10.15.0.0/16
+15 = 00001111
+First four bits: 0000
+Unsafe - overlaps.
+
+D. 10.16.0.0/12
+16 = 00010000
+First four bits: 0001
+Safe - no overlap.
+
+Answer: A and D.

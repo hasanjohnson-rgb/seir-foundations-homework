@@ -1,0 +1,26 @@
+NETWORK ARCHITECTURE — Hasan Johnson
+Designed for region: us-east-1
+Availability Zones: us-east-1a, us-east-1b, us-east-1c
+
+VPC
+  Name:        SEIR-Net-Hasan
+  CIDR:        10.174.0.0/16
+
+Public Subnet
+A: 10.174.1.0/24
+B: 10.174.2.0/24
+C: 10.174.3.0/24
+
+Private Subnet 1
+A: 10.174.11.0/24
+B: 10.174.12.0/24
+C: 10.174.13.0/24
+
+Private Subnet 2
+A: 10.174.21.0/24
+B: 10.174.22.0/24
+C: 10.174.23.0/24
+
+WHY I DESIGNED IT THIS WAY
+
+I selected a /16 CIDR block for my VPC because it provides 65,536 IPv4 addresses and leaves room for future expansion. Each of my nine subnets uses a /24 CIDR block, providing 256 total addresses, of which 251 are normally assignable in AWS. I organized the network into three tiers across three Availability Zones to improve availability and separate resources according to their functions. The public subnets will initially host EC2 instances and may later support an Application Load Balancer. Private Subnet 1 is intended for application servers, while Private Subnet 2 is reserved for database resources such as Amazon Aurora. The third octet identifies both the network tier and Availability Zone: 1–3 indicate public subnets, 11–13 indicate Private Tier 1, and 21–23 indicate Private Tier 2. The final digit of the third octet identifies Availability Zone A, B, or C. For example, 10.174.22.50 identifies a private database-tier address in Availability Zone B. This addressing structure provides nine non-overlapping subnets while preserving additional address space for future infrastructure.

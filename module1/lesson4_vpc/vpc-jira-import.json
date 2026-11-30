@@ -1,0 +1,22 @@
+{
+  "project": "SNC",
+  "region": "us-east-1",
+  "vpc_cidr": "10.174.0.0/16",
+  "epic": "SNC-1",
+  "tasks": [
+    "SNC-2",
+    "SNC-3",
+    "SNC-4",
+    "SNC-5",
+    "SNC-6",
+    "SNC-7",
+    "SNC-8",
+    "SNC-9",
+    "SNC-10",
+    "SNC-11",
+    "SNC-12",
+    "SNC-13",
+    "SNC-14",
+    "SNC-15"
+  ]
+}

@@ -1,0 +1,7 @@
+
+.env
+balerica-network.env
+balerica-network.env.deleted.*
+
+__pycache__/
+*.pyc
