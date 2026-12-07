@@ -11,3 +11,5 @@ crash.*.log
 *.pem
 !terraform.tfvars.example
 !.terraform.lock.hcl
+
+.bootstrap-venv/
