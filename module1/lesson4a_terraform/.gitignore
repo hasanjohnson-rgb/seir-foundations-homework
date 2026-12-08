@@ -15,3 +15,15 @@ crash.*.log
 .bootstrap-venv/
 
 backend-runtime-policy.json
+
+*.tfplan.json
+
+*.tfstate.json
+
+*.tfbackend
+
+*.key
+
+.venv/
+
+__pycache__/
