@@ -86,3 +86,43 @@ be committed to GitHub.
 The class5 VPC must not be destroyed because
 it is required for the next class.
 
+
+## BAM_8.1 - My Own Terraform VPC
+
+- Date: December 9, 2026
+- Working directory: bam8_mine
+- AWS region: us-east-1
+- Resource address: aws_vpc.mine
+- VPC name: Balerica
+- VPC ID: vpc-0e69723966a64fb48
+- CIDR: 10.174.0.0/16
+- Owner: Chewbacca
+- Apply result: 1 added, 0 changed, 0 destroyed.
+- Destroy result: 1 resource destroyed.
+- Final state list: Empty.
+- State list exit code: 0.
+
+The Owner tag came from the tags block in my
+1-VPC.tf configuration file.
+
+I created a separate bam8_mine directory so that
+its Terraform configuration and local state were
+independent of the class5 environment.
+
+Before destruction, I used pwd to verify my
+working directory and reviewed the destruction
+plan to confirm that only aws_vpc.mine would
+be destroyed.
+
+After destruction, I verified that the state list
+was empty. I also independently confirmed using
+the AWS CLI that the class VPC in Ireland remained
+available and unchanged in its ID and CIDR.
+
+Evidence: screenshots/BAM_8.1.jpg
+
+The screenshot shows the destruction plan,
+CIDR, Owner tag, successful destruction,
+and empty state list. State show was performed
+before destruction but is not visible in this
+screenshot.

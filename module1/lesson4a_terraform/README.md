@@ -67,3 +67,23 @@ The class VPC and its Terraform state have been preserved
 for the next classroom exercise. Sensitive state files
 and AWS credentials must not be committed to GitHub.
 
+
+## BAM_8.1 - Extra Credit
+
+| Requirement | Result |
+|---|---|
+| Separate bam8_mine directory | Complete |
+| Resource | aws_vpc.mine |
+| VPC ID | vpc-0e69723966a64fb48 |
+| CIDR | 10.174.0.0/16 |
+| Owner | Chewbacca |
+| Creation plan | 1 to add |
+| Apply | 1 resource added |
+| Destruction plan | 1 to destroy |
+| Destroy | 1 resource destroyed |
+| Final state list | Empty |
+| Class VPC preserved | Verified available |
+| Screenshot | [BAM_8.1.jpg](screenshots/BAM_8.1.jpg) |
+
+Screenshot evidence includes the destruction plan
+rather than the earlier state show output.
