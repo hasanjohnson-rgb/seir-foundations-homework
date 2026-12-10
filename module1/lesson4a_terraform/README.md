@@ -61,7 +61,7 @@ confirmed an empty state list and no matching AWS VPC.
 | Network console verification | Complete | screenshots/tf_network_console.jpg |
 | Network destruction | Complete; 18 destroyed | screenshots/tf_destroy.jpg |
 | S3 state bucket preserved | Verified | Notes |
-| 21 Terraform deployments | 5 of 21 complete | runs/ |
+| 21 Terraform deployments | 12 of 21 complete | runs/ |
 | Terraform interview quiz | Pending | terraform_interview_HasanJohnson.txt |
 | Terraform notes | In progress | lesson4a_notes.md |
 
@@ -80,13 +80,13 @@ Every run must end with destruction and an empty state list.
 | run03 | 10.176.0.0/16 | [Screenshot](runs/run03/run03_resource_map.jpg) | [Plan](runs/run03/tfplan-1796881902.txt) | Complete - manual recovery |
 | run04 | 10.177.0.0/16 | [Screenshot](runs/run04/run04_resource_map.jpg) | [Plan](runs/run04/tfplan-1796883580.txt) | Complete |
 | run05 | 10.178.0.0/16 | [Screenshot](runs/run05/run05_resource_map.jpg) | [Plan](runs/run05/tfplan-1796884447.txt) | Complete |
-| run06 | 10.179.0.0/16 | Pending | Pending | Pending |
-| run07 | 10.180.0.0/16 | Pending | Pending | Pending |
-| run08 | 10.181.0.0/16 | Pending | Pending | Pending |
-| run09 | 10.182.0.0/16 | Pending | Pending | Pending |
-| run10 | 10.183.0.0/16 | Pending | Pending | Pending |
-| run11 | 10.184.0.0/16 | Pending | Pending | Pending |
-| run12 | 10.185.0.0/16 | Pending | Pending | Pending |
+| run06 | 10.179.0.0/16 | [Resource Map](runs/run06/run06_resource_map.jpg) | [Plan](runs/run06/tfplan-1796924778.txt) | Complete - manual recovery |
+| run07 | 10.180.0.0/16 | [Resource Map](runs/run07/run07_resource_map.jpg) | [Plan](runs/run07/tfplan-1796926286.txt) | Complete |
+| run08 | 10.181.0.0/16 | [Resource Map](runs/run08/run08_resource_map.jpg) | [Plan](runs/run08/tfplan-1796927548.txt) | Complete |
+| run09 | 10.182.0.0/16 | [Resource Map](runs/run09/run09_resource_map.jpg) | [Plan](runs/run09/tfplan-1796930343.txt) | Complete |
+| run10 | 10.183.0.0/16 | [Resource Map](runs/run10/run10_resource_map.jpg) | [Plan](runs/run10/tfplan-1796931074.txt) | Complete |
+| run11 | 10.184.0.0/16 | [Resource Map](runs/run11/run11_resource_map.jpg) | [Plan](runs/run11/tfplan-1796931873.txt) | Complete |
+| run12 | 10.185.0.0/16 | [Resource Map](runs/run12/run12_resource_map.jpg) | [Plan](runs/run12/tfplan-1796934009.txt) | Complete |
 | run13 | 10.186.0.0/16 | Pending | Pending | Pending |
 | run14 | 10.187.0.0/16 | Pending | Pending | Pending |
 | run15 | 10.188.0.0/16 | Pending | Pending | Pending |
