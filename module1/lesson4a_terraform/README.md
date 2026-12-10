@@ -61,7 +61,7 @@ confirmed an empty state list and no matching AWS VPC.
 | Network console verification | Complete | screenshots/tf_network_console.jpg |
 | Network destruction | Complete; 18 destroyed | screenshots/tf_destroy.jpg |
 | S3 state bucket preserved | Verified | Notes |
-| 21 Terraform deployments | Pending | runs/ |
+| 21 Terraform deployments | 5 of 21 complete | runs/ |
 | Terraform interview quiz | Pending | terraform_interview_HasanJohnson.txt |
 | Terraform notes | In progress | lesson4a_notes.md |
 
@@ -73,13 +73,39 @@ Ending CIDR: 10.194.0.0/16
 Maximum seven runs per calendar day.
 Every run must end with destruction and an empty state list.
 
+| Run | VPC CIDR | Resource Map | Saved Plan | Status |
+|---|---|---|---|---|
+| run01 | 10.174.0.0/16 | [Screenshot](runs/run01/run01_resource_map.jpg) | [Plan](runs/run01/tfplan-1796877347.txt) | Complete |
+| run02 | 10.175.0.0/16 | [Screenshot](runs/run02/run02_resource_map.jpg) | [Plan](runs/run02/tfplan-1796879791.txt) | Complete - manual recovery |
+| run03 | 10.176.0.0/16 | [Screenshot](runs/run03/run03_resource_map.jpg) | [Plan](runs/run03/tfplan-1796881902.txt) | Complete - manual recovery |
+| run04 | 10.177.0.0/16 | [Screenshot](runs/run04/run04_resource_map.jpg) | [Plan](runs/run04/tfplan-1796883580.txt) | Complete |
+| run05 | 10.178.0.0/16 | [Screenshot](runs/run05/run05_resource_map.jpg) | [Plan](runs/run05/tfplan-1796884447.txt) | Complete |
+| run06 | 10.179.0.0/16 | Pending | Pending | Pending |
+| run07 | 10.180.0.0/16 | Pending | Pending | Pending |
+| run08 | 10.181.0.0/16 | Pending | Pending | Pending |
+| run09 | 10.182.0.0/16 | Pending | Pending | Pending |
+| run10 | 10.183.0.0/16 | Pending | Pending | Pending |
+| run11 | 10.184.0.0/16 | Pending | Pending | Pending |
+| run12 | 10.185.0.0/16 | Pending | Pending | Pending |
+| run13 | 10.186.0.0/16 | Pending | Pending | Pending |
+| run14 | 10.187.0.0/16 | Pending | Pending | Pending |
+| run15 | 10.188.0.0/16 | Pending | Pending | Pending |
+| run16 | 10.189.0.0/16 | Pending | Pending | Pending |
+| run17 | 10.190.0.0/16 | Pending | Pending | Pending |
+| run18 | 10.191.0.0/16 | Pending | Pending | Pending |
+| run19 | 10.192.0.0/16 | Pending | Pending | Pending |
+| run20 | 10.193.0.0/16 | Pending | Pending | Pending |
+| run21 | 10.194.0.0/16 | Pending | Pending | Pending |
+
+[Deployment run log](runs/run_log.md)
+
 ## Week 9 Extra Credit
 
 | Assignment | Status |
 |---|---|
 | BAM_9.1 - Rename without destroying | Pending |
 | BAM_9.2 - One NAT per AZ | Pending |
-| BAM_9.3 - Automate the 21 runs | Pending |
+| BAM_9.3 - Automate the 21 runs | Complete - [Evidence](screenshots/BAM_9.3.jpg) |
 | BAM_9.4 - Jira change control | Pending |
 | BAM_9.5 - Jira approval gate | Pending |
 | BAM_9.6 - Variables and validation | Pending |

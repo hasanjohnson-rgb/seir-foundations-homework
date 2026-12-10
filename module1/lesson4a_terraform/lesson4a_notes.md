@@ -210,3 +210,86 @@ exercise, not its current status.
 - screenshots/tf_network_console.jpg
 - screenshots/tf_destroy.jpg
 - change_control/network-plan-20261209-184414.txt
+
+
+## BAM 9.3 - Terraform Automation
+
+Date: December 9, 2026
+
+I developed a Bash automation script named run_lab.sh
+to simplify the required 21 Terraform deployments.
+The script generates a unique VPC name and CIDR for
+each run while preserving the classroom network design.
+
+I use human approval gates to ensure that automated
+operations follow the intended deployment plan.
+Human oversight allows me to troubleshoot unexpected
+results, exercise judgment, and respond creatively
+to unforeseen circumstances before proceeding.
+
+The script requires approval before preparation,
+initialization, planning, applying, destruction planning,
+and destruction. It also checks for screenshot evidence,
+enforces the seven-run daily limit, verifies cleanup,
+and records deployment activity in run_log.md.
+
+I destroy the network after every run to minimize AWS
+infrastructure costs, prevent unnecessary resource
+consumption, and maintain oversight of each deployment.
+This reinforces responsible cloud resource management
+and allows me to evaluate each Terraform run independently.
+
+### Deployment Results
+
+- Five successful deployments.
+- Three uninterrupted automated runs: 01, 04 and 05.
+- Two automated deployments with manual recovery: 02 and 03.
+- Terraform-managed resources created: 90.
+- Terraform-managed resources destroyed: 90.
+- Remaining lab resources: 0.
+- Required deployments remaining: 16.
+
+### Troubleshooting and Lessons Learned
+
+Runs 02 and 03 required manual recovery because of
+screenshot location problems and script interruption.
+I reviewed separate destruction plans, destroyed all
+resources, independently verified AWS cleanup, and
+documented both recoveries in the run log.
+
+I improved the screenshot checkpoint to allow retries
+without terminating the automation. I learned that
+Ctrl+C in Bash interrupts an active process, whereas
+copying files in Windows Explorer does not.
+
+Run 01 took 24 minutes and 40 seconds from its logged
+start to completion. Run 05 took 8 minutes and 18 seconds.
+Repeated practice and automation reduced the elapsed
+deployment cycle time.
+
+### Execution Environment
+
+The script was executed from a separate class5_21runs
+technical workspace using local Terraform state.
+The workspace contains the six classroom Terraform
+configuration files and an immutable templates directory.
+
+The submitted script and templates are retained under
+bam9/. The script uses my local workspace and evidence
+paths, which must be adjusted for another environment.
+
+Example commands from the configured technical workspace:
+
+    bash run_lab.sh 06 --check
+    bash run_lab.sh 06 --execute
+
+The first command performs offline safety checks.
+The second starts the human-controlled deployment workflow.
+
+### Evidence
+
+- screenshots/BAM_9.3.jpg
+- bam9/run_lab.sh
+- bam9/templates/
+- runs/run_log.md
+- runs/run01/ through runs/run05/
