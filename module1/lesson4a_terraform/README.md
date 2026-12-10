@@ -35,8 +35,8 @@
 | Class 5 region | eu-west-1 |
 | Class 5 VPC ID | vpc-0224171f22229162d |
 | Class 5 CIDR | 10.32.0.0/16 |
-| Class 5 state | Local, preserved |
-| Class 5 VPC status | Available |
+| Class 5 state | Remote S3 state preserved |
+| Class 5 VPC status | Destroyed and verified |
 | Assigned Week 7 CIDR | 10.174.0.0/16 |
 | BAM_8.1 state list | Empty |
 | BAM_8.1 AWS teardown | Verified December 9, 2026 |
@@ -55,12 +55,12 @@ confirmed an empty state list and no matching AWS VPC.
 | Udemy Terraform on AWS Sections 2-3 | Pending | screenshots/Udemy_AWSTF_Sections2-3.jpg |
 | Required videos | Pending | Notes |
 | Deep-dive reading | Pending | Notes |
-| S3 bootstrap | Pending | screenshots/tf_bootstrap.jpg |
-| Remote state migration | Pending | screenshots/tf_migrate.jpg |
-| Network deployment | Pending | screenshots/tf_network_apply.jpg |
-| Network console verification | Pending | screenshots/tf_network_console.jpg |
-| Network destruction | Pending | screenshots/tf_destroy.jpg |
-| S3 state bucket preserved | Pending | Notes |
+| S3 bootstrap | Complete | screenshots/tf_bootstrap.jpg |
+| Remote state migration | Complete | screenshots/tf_migrate.jpg |
+| Network deployment | Complete; 18 resources verified | screenshots/tf_network_apply.jpg |
+| Network console verification | Complete | screenshots/tf_network_console.jpg |
+| Network destruction | Complete; 18 destroyed | screenshots/tf_destroy.jpg |
+| S3 state bucket preserved | Verified | Notes |
 | 21 Terraform deployments | Pending | runs/ |
 | Terraform interview quiz | Pending | terraform_interview_HasanJohnson.txt |
 | Terraform notes | In progress | lesson4a_notes.md |

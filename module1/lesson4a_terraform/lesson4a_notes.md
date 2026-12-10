@@ -126,3 +126,87 @@ CIDR, Owner tag, successful destruction,
 and empty state list. State show was performed
 before destruction but is not visible in this
 screenshot.
+
+
+---
+
+## Week 9 - Remote State and the Network
+
+Date: December 9, 2026
+
+I migrated my local Terraform state to an encrypted
+S3 backend in eu-west-1. The bootstrap configuration
+created five resources, including the bucket, versioning,
+encryption, public access protection and folder marker.
+
+Remote state allows Terraform to maintain its recorded
+infrastructure in a centralized location. State locking
+helps prevent conflicting operations against that state.
+
+I corrected outdated AWS provider syntax by replacing
+the Elastic IP vpc argument with domain = "vpc" and
+converting both route tables to inline route blocks.
+
+I reviewed a saved network plan containing 17 additions,
+zero changes and zero destructions. The completed network
+contained 18 Terraform-managed resources, including the
+original VPC and six subnets across three Availability Zones.
+
+### Why Use One NAT Gateway?
+
+The classroom network uses one NAT gateway in the public
+subnet in eu-west-1a. All three private subnets use this
+gateway for outbound internet access.
+
+A single NAT gateway reduces costs compared with deploying
+one in every Availability Zone. However, it introduces
+a dependency on one Availability Zone and can generate
+cross-AZ data transfer charges. If that gateway becomes
+unavailable, all three private subnets can lose their
+outbound internet connectivity through it.
+
+### Duplicate Apply and State Protection
+
+My command history showed that I executed the saved
+network apply command twice. The second attempt was
+rejected because the saved plan was stale.
+
+Terraform state contained exactly 18 resources, and
+an independent AWS verification confirmed that the VPC
+and NAT gateway were available. A subsequent Terraform
+plan reported no changes.
+
+The network apply screenshot documents post-deployment
+verification rather than the original apply completion
+message.
+
+### Destruction and Cleanup
+
+I reviewed a saved destruction plan containing exactly
+18 resource deletions and no S3 resource deletions.
+
+The destruction completed successfully.
+
+- Resources destroyed: 18
+- Remaining network resources: 0
+- VPC: Deleted
+- NAT gateway: Deleted
+- Elastic IP: Released
+- S3 remote state: Preserved
+- S3 encryption: AES256
+- S3 verification exit code: 0
+
+The S3 state object remained accessible after teardown.
+
+The earlier Week 8 statements about preserving the
+classroom VPC describe its status before this Week 9
+exercise, not its current status.
+
+### Evidence
+
+- screenshots/tf_bootstrap.jpg
+- screenshots/tf_migrate.jpg
+- screenshots/tf_network_apply.jpg
+- screenshots/tf_network_console.jpg
+- screenshots/tf_destroy.jpg
+- change_control/network-plan-20261209-184414.txt
