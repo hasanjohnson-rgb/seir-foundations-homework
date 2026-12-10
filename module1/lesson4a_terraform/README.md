@@ -62,7 +62,7 @@ confirmed an empty state list and no matching AWS VPC.
 | Network destruction | Complete; 18 destroyed | screenshots/tf_destroy.jpg |
 | S3 state bucket preserved | Verified | Notes |
 | 21 Terraform deployments | 12 of 21 complete | runs/ |
-| Terraform interview quiz | Pending | terraform_interview_HasanJohnson.txt |
+| Terraform interview quiz | Complete - 12 of 12 | [Interview Answers](terraform_interview_THasanJohnson.txt) |
 | Terraform notes | In progress | lesson4a_notes.md |
 
 ## 21 Deployment Runs
