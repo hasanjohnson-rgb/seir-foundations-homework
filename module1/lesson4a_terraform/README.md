@@ -1,89 +1,97 @@
 # SEIR Foundations - Module 1, Lesson 4A
-## Week 8: Catch Up, Then Terraform It
+## Week 9: Build It, Check It, Destroy It
 
 **Student:** Dr. T. Hasan Johnson
 **Instructor:** Theo
-**Completion date:** December 9, 2026
+**Started:** December 9, 2026
 **Time zone:** America/Los_Angeles (PST)
+**Deadline:** December 22, 2026, 9:00 AM PST
 
-## Homework Evidence Checklist
+## Previous Homework
+
+- [Week 7 Submission](https://github.com/hasanjohnson-rgb/seir-foundations-homework/tree/main/module1/lesson4_vpc)
+- [Week 8 Submission](https://github.com/hasanjohnson-rgb/seir-foundations-homework/tree/week8-homework/module1/lesson4a_terraform)
+
+## Previous Homework Verification
 
 | Requirement | Status | Evidence |
 |---|---|---|
-| Week 7 homework | Previously submitted | ../lesson4_vpc/ |
-| BAM_7.1-7.7 | Screenshots uploaded | ../lesson4_vpc/screenshots/ |
-| BAM_7.5 teardown ticket due date | Complete - December 8, 2026 | Jira SNH-19 |
-| Terraform prerequisite check | Complete | screenshots/tf_prereq_check.jpg |
-| Class5 configuration | Complete | 0-Auth.tf and 1-VPC.tf in local class5 folder |
-| Terraform initialization | Passed | AWS provider installed |
-| Terraform validation | Passed | Configuration valid |
-| Terraform plan | Passed | 1 to add, 0 to change, 0 to destroy |
-| Terraform apply | Complete | screenshots/tf_apply.jpg |
-| AWS console verification | Complete | screenshots/tf_vpc_console.jpg |
-| Terraform notes | Complete | lesson4a_notes.md |
-| Class VPC preserved | Yes | aws_vpc.app1 |
-| Terraform state preserved | Yes | Local class5 state |
+| Week 7 homework | Previously submitted | Week 7 link above |
+| BAM_7.1-7.7 | All screenshot files committed | Week 7 screenshots |
+| Week 7 network architecture | CIDRs verified | Week 7 architecture document |
+| BAM_7.4 | Individual subnet CIDRs not visible in screenshot | Week 7 evidence |
+| BAM_7.5 | Due date updated to December 22 | screenshots/BAM_7.5_Week9.jpg |
+| Week 8 homework | GitHub push verified | Week 8 link above |
+| Terraform prerequisite check | Passed; redaction updated | screenshots/tf_prereq_check.jpg |
+| Initial Class 5 apply | Complete | screenshots/tf_apply.jpg |
+| Initial Class 5 console verification | Complete | screenshots/tf_vpc_console.jpg |
+| BAM_8.1 | Teardown verified | screenshots/BAM_8.1.jpg |
 
-## Terraform Deployment Evidence
+## Verified Infrastructure Baseline
 
 | Item | Result |
 |---|---|
-| Deployment date | December 9, 2026 |
-| Deployment time | 12:23 PM PST |
-| Time zone | America/Los_Angeles |
-| AWS region | eu-west-1 (Ireland) |
-| Terraform version | 1.17.3 |
-| AWS provider version | 6.75.0 |
-| AWS CLI version | 2.42.4 |
-| Terraform resource | aws_vpc.app1 |
-| VPC ID | vpc-0224171f22229162d |
-| VPC CIDR | 10.32.0.0/16 |
-| Plan result | 1 to add, 0 to change, 0 to destroy |
-| Apply result | 1 added, 0 changed, 0 destroyed |
-| State list | aws_vpc.app1 |
-| AWS VPC status | Available |
-| VPC IDs match | Yes |
-| State location | Local class5/terraform.tfstate |
-| VPC destroyed | No |
+| Class 5 resource | aws_vpc.app1 |
+| Class 5 region | eu-west-1 |
+| Class 5 VPC ID | vpc-0224171f22229162d |
+| Class 5 CIDR | 10.32.0.0/16 |
+| Class 5 state | Local, preserved |
+| Class 5 VPC status | Available |
+| Assigned Week 7 CIDR | 10.174.0.0/16 |
+| BAM_8.1 state list | Empty |
+| BAM_8.1 AWS teardown | Verified December 9, 2026 |
 
-## VPC Tags
+BAM_8.1 screenshot shows the destruction plan rather
+than the earlier state show output. Subsequent checks
+confirmed an empty state list and no matching AWS VPC.
 
-| Key | Value |
+## Week 9 Required Evidence
+
+| Requirement | Status | Evidence |
+|---|---|---|
+| Maarek Section 12 quiz | Pending | screenshots/Maarek_Section12_quiz.jpg |
+| Maarek Section 13 quiz | Pending | screenshots/Maarek_Section13_quiz.jpg |
+| Udemy Terraform Associate Sections 3-4 | Pending | screenshots/Udemy_TFCert_Sections3-4.jpg |
+| Udemy Terraform on AWS Sections 2-3 | Pending | screenshots/Udemy_AWSTF_Sections2-3.jpg |
+| Required videos | Pending | Notes |
+| Deep-dive reading | Pending | Notes |
+| S3 bootstrap | Pending | screenshots/tf_bootstrap.jpg |
+| Remote state migration | Pending | screenshots/tf_migrate.jpg |
+| Network deployment | Pending | screenshots/tf_network_apply.jpg |
+| Network console verification | Pending | screenshots/tf_network_console.jpg |
+| Network destruction | Pending | screenshots/tf_destroy.jpg |
+| S3 state bucket preserved | Pending | Notes |
+| 21 Terraform deployments | Pending | runs/ |
+| Terraform interview quiz | Pending | terraform_interview_HasanJohnson.txt |
+| Terraform notes | In progress | lesson4a_notes.md |
+
+## 21 Deployment Runs
+
+Starting CIDR: 10.174.0.0/16
+Ending CIDR: 10.194.0.0/16
+
+Maximum seven runs per calendar day.
+Every run must end with destruction and an empty state list.
+
+## Week 9 Extra Credit
+
+| Assignment | Status |
 |---|---|
-| Name | app1 |
-| Owner | Chewbacca |
-| Planet | Mustafar |
-| Service | application1 |
+| BAM_9.1 - Rename without destroying | Pending |
+| BAM_9.2 - One NAT per AZ | Pending |
+| BAM_9.3 - Automate the 21 runs | Pending |
+| BAM_9.4 - Jira change control | Pending |
+| BAM_9.5 - Jira approval gate | Pending |
+| BAM_9.6 - Variables and validation | Pending |
+| BAM_9.7 - Module refactoring | Pending |
 
-## Screenshots
+## Security and Operational Rules
 
-- [Terraform prerequisite check](screenshots/tf_prereq_check.jpg)
-- [Terraform apply and state verification](screenshots/tf_apply.jpg)
-- [AWS Ireland VPC console](screenshots/tf_vpc_console.jpg)
-
-## Infrastructure Preservation
-
-The class VPC and its Terraform state have been preserved
-for the next classroom exercise. Sensitive state files
-and AWS credentials must not be committed to GitHub.
-
-
-## BAM_8.1 - Extra Credit
-
-| Requirement | Result |
-|---|---|
-| Separate bam8_mine directory | Complete |
-| Resource | aws_vpc.mine |
-| VPC ID | vpc-0e69723966a64fb48 |
-| CIDR | 10.174.0.0/16 |
-| Owner | Chewbacca |
-| Creation plan | 1 to add |
-| Apply | 1 resource added |
-| Destruction plan | 1 to destroy |
-| Destroy | 1 resource destroyed |
-| Final state list | Empty |
-| Class VPC preserved | Verified available |
-| Screenshot | [BAM_8.1.jpg](screenshots/BAM_8.1.jpg) |
-
-Screenshot evidence includes the destruction plan
-rather than the earlier state show output.
+- Follow IPAD: init, plan, apply, destroy.
+- Read every plan before applying.
+- Confirm the working directory before destroying.
+- Never commit Terraform state, state backups, credentials,
+  binary plan files, .tfvars files, or .terraform directories.
+- Redact AWS account numbers from screenshots.
+- Destroy temporary infrastructure after each exercise.
+- Preserve the designated S3 backend bucket.
