@@ -345,3 +345,83 @@ A saved destruction plan was applied, resulting in an
 Apply complete message confirming one resource destroyed.
 ChatGPT assisted with commands, evidence organization,
 and reflection editing.
+
+
+## BAM 9.2 - One NAT Gateway per Availability Zone
+
+Completed December 10, 2026.
+
+### Technical results
+
+- Region: Europe (Ireland), eu-west-1
+- VPC CIDR: 10.32.0.0/16
+- Three NAT gateways and three Elastic IPs
+- Three private route tables and one public route table
+- Plan: 24 to add, 0 to change, 0 to destroy
+- Apply: 24 added
+- Destroy: 24 destroyed
+- Final Terraform state: empty
+- AWS cleanup: independently verified
+
+The AWS Resource map displayed five route tables because
+AWS automatically creates a default main route table.
+
+### NAT Gateway Pricing
+
+Pricing research date: December 10, 2026.
+
+Europe (Ireland) zonal NAT gateway rate: $0.048 per hour.
+
+One NAT gateway:
+$0.048 x 730 hours = $35.04 per month.
+
+Three NAT gateways:
+$0.048 x 730 hours x 3 = $105.12 per month.
+
+Additional monthly cost: $70.08.
+Additional annual cost: $840.96.
+
+These calculations exclude data processing, data transfer,
+and public IPv4 address charges.
+
+### Reflection 1 - Cost versus resilience
+
+I believe the additional cost is justified when the
+infrastructure supports a production environment where
+downtime could result in lost revenue, disrupted services,
+or diminished customer confidence. For example, an online
+store that processes customer payments would benefit from
+having independent NAT gateways in each availability zone.
+However, for a temporary training environment, the
+additional expense would generally be unnecessary.
+This exercise demonstrates the importance of balancing
+infrastructure resilience with responsible financial
+management.
+
+### Reflection 2 - Regional NAT Gateway
+
+A Regional NAT Gateway allows AWS to manage a single
+logical NAT gateway that automatically expands across
+availability zones according to workload requirements
+when configured in automatic mode. This could simplify
+our Terraform design by eliminating the need to
+independently manage three zonal NAT gateways and their
+separate private routing configurations, although AWS
+still charges for each supported availability zone.
+
+### Sources
+
+- https://aws.amazon.com/vpc/pricing/
+- https://www.newatlanta.com/finops/aws-nat-gateway-pricing/
+- https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateways-regional.html
+
+The Ireland rate was corroborated using published AWS
+Price List data because the official pricing page's
+interactive regional selector was not directly accessible.
+
+### Implementation notes
+
+Theo's configuration was adapted for AWS provider v6.75.0,
+including replacing vpc = true with domain = "vpc".
+ChatGPT assisted with implementation, pricing research,
+reflection editing, and documentation.
