@@ -107,7 +107,7 @@ Every run must end with destruction and an empty state list.
 | BAM_9.2 - One NAT per AZ | Complete - [Resource map](screenshots/BAM_9.2.jpg) and [Destroy](screenshots/BAM_9.2_destroy.jpg) |
 | BAM_9.3 - Automate the 21 runs | Complete - [Evidence](screenshots/BAM_9.3.jpg) |
 | BAM_9.4 - Jira change control | Complete - [SNH-20](https://hasanjohnson.atlassian.net/browse/SNH-20) - [Evidence](screenshots/BAM_9.4.jpg) - [Approval](screenshots/BAM_9.4_approval.jpg) - [Apply](screenshots/BAM_9.4_apply.jpg) |
-| BAM_9.5 - Jira approval gate | Pending |
+| BAM_9.5 - Jira approval gate | Complete - [SNH-21](https://hasanjohnson.atlassian.net/browse/SNH-21) - [Terminal](screenshots/BAM_9.5.jpg) - [Jira](screenshots/BAM_9.5_jira.jpg) |
 | BAM_9.6 - Variables and validation | Pending |
 | BAM_9.7 - Module refactoring | Pending |
 

@@ -482,3 +482,55 @@ change request used for this assignment.
 Theo's original Python script was used with
 ChatGPT assistance for setup, verification,
 and documentation.
+
+
+## BAM 9.5 - Jira Approval Gate
+
+Completed December 11, 2026.
+
+- Jira ticket: SNH-21
+- Initial unapproved request: rejected
+- Approved plan SHA-256 comparison: matched
+- Successful deployment: 2:15 PM PST
+- Resources added: 18
+- Automated Jira success comment: posted
+- Duplicate apply attempt: rejected as stale
+- Resources destroyed: 18
+- Final Terraform state: empty
+- AWS cleanup verified: 3:01 PM PST
+- S3 backend preserved
+
+The terminal screenshot contains clearly identified
+excerpts recovered from the original terminal history.
+
+### Reflection Question 1
+
+When I regenerated my Terraform plan after destruction,
+the approval gate still passed because the readable
+contents of the new plan were identical to the approved
+Jira attachment. Both produced the same SHA-256
+fingerprint. Had the plan contents changed, the script
+would have rejected it.
+
+This demonstrates that the approval gate verifies
+the proposed changes rather than simply the filename.
+However, a production system should also consider
+whether an approval has already been used and whether
+it remains valid.
+
+### Reflection Question 2
+
+The separation of duties provides an independent
+level of oversight and accountability. Having another
+person review a proposed change reduces the likelihood
+of mistakes, unauthorized changes, security
+vulnerabilities, and unnecessary expenses.
+
+It also prevents one individual from exercising
+unchecked control over the entire deployment process.
+This is particularly important when managing shared
+infrastructure and organizational resources.
+
+Theo's original approval script was used with
+ChatGPT assistance for setup, troubleshooting,
+evidence recovery, and documentation.
