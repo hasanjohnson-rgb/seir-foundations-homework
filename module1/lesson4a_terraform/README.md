@@ -103,7 +103,7 @@ Every run must end with destruction and an empty state list.
 
 | Assignment | Status |
 |---|---|
-| BAM_9.1 - Rename without destroying | Pending |
+| BAM_9.1 - Rename without destroying | Complete - [Evidence](screenshots/BAM_9.1.jpg) |
 | BAM_9.2 - One NAT per AZ | Pending |
 | BAM_9.3 - Automate the 21 runs | Complete - [Evidence](screenshots/BAM_9.3.jpg) |
 | BAM_9.4 - Jira change control | Pending |

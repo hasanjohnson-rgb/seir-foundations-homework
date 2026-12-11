@@ -310,3 +310,38 @@ Terraform-managed resources. No deployment network resources
 remain active. This exercise reinforced the importance of
 repeatable infrastructure, human oversight, evidence collection,
 state management, and responsible cloud cost management.
+
+
+## BAM 9.1 - Rename Without Destroying
+
+Completed December 10, 2026.
+
+The original renaming plan proposed one addition and one
+destruction. After adding the moved block, Terraform planned
+zero additions, changes, or destructions. The original VPC ID
+was preserved. The VPC was subsequently destroyed, the state
+list was empty, and AWS cleanup was independently verified.
+
+### Reflection
+
+If aws_vpc.mine contained 17 dependent resources, the original
+renaming plan could have resulted in the destruction and
+reconstruction of the entire network. In a production
+environment, this could cause significant operational disruptions,
+financial expenses, and potentially affect customers.
+By using a moved block, I can communicate to Terraform that
+the resource address has changed without requiring the
+destruction of existing infrastructure. This directly relates
+to interview Question 6 because it demonstrates the importance
+of understanding how Terraform identifies and manages resources
+through its state. This exercise also reinforces the importance
+of reviewing every plan before applying it, exercising human
+judgment, and practicing responsible infrastructure management.
+
+### Evidence notes
+
+The screenshot displays extracted genuine terminal results.
+A saved destruction plan was applied, resulting in an
+Apply complete message confirming one resource destroyed.
+ChatGPT assisted with commands, evidence organization,
+and reflection editing.
