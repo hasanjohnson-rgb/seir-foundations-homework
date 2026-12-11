@@ -444,3 +444,41 @@ Remaining deployment resources: zero.
 
 The seven-run daily limit was observed. Runs 20 and 21
 remain scheduled for December 12, 2026.
+
+
+## BAM 9.4 - Jira Change Control
+
+Completed December 11, 2026.
+
+- Jira space: SEIR-Net_HasanJohnson
+- Ticket: SNH-20
+- Change request created: December 10, 2026
+- Approver: John Walker, Jr.
+- Written approval received: December 11, 2026
+- Deployment started: December 11, 2026, 1:11 PM PST
+- Plan: 18 to add, 0 to change, 0 to destroy
+- Apply: 18 resources added
+- Destroy: 18 resources destroyed
+- Final Terraform state: zero resources
+- AWS cleanup verified: 1:27 PM PST
+
+The original saved plan was applied after receiving
+documented approval from a colleague. The saved plan
+was checked against the local attachment copy before
+deployment.
+
+The VPC and Elastic IP were removed, and the NAT
+gateway was confirmed deleted. The S3 backend was
+not included in the destruction plan.
+
+This exercise demonstrates separation of duties,
+change control, systems integration, and responsible
+infrastructure management.
+
+An initial ticket, SNC-16, was mistakenly created
+in the wrong Jira space. SNH-20 is the correct
+change request used for this assignment.
+
+Theo's original Python script was used with
+ChatGPT assistance for setup, verification,
+and documentation.
