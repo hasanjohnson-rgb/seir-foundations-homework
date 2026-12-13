@@ -1,4 +1,4 @@
-# Special Lab 4A - Gates 01-16
+# Lesson4ab_Terraform (Gates 1-16)
 
 Student: Dr. T. Hasan Johnson
 Instructor: Theo

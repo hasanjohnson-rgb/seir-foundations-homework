@@ -12,7 +12,7 @@
 - [Lesson3_Jira (Week 5)](Lesson3_Jira%20%28Week%205%29/) - 14 screenshots in screenshots/
 - [Lesson4_VPC (Week 7)](Lesson4_VPC%20%28Week%207%29/) - 22 screenshots in screenshots/
 - [Lesson4a_Terraform (Week 8)](Lesson4a_Terraform%20%28Week%208%29/) - 4 screenshots in screenshots/
-- [Special_Lab4A (Gates 01-16)](Special_Lab4A%20%28Gates%2001-16%29/) - 6 screenshots in screenshots/
+- [Lesson4ab_Terraform (Gates 1-16)](Lesson4ab_Terraform%20%28Gates%201-16%29/) - 6 screenshots in screenshots/
 - [Lesson4a_Terraform (Week 9)](Lesson4a_Terraform%20%28Week%209%29/) - 19 screenshots in screenshots/
 
 Week 6 was a catch-up week.
