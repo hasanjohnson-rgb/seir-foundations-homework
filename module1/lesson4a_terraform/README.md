@@ -61,7 +61,7 @@ confirmed an empty state list and no matching AWS VPC.
 | Network console verification | Complete | screenshots/tf_network_console.jpg |
 | Network destruction | Complete; 18 destroyed | screenshots/tf_destroy.jpg |
 | S3 state bucket preserved | Verified | Notes |
-| 21 Terraform deployments | 19 of 21 complete | runs/ |
+| 21 Terraform deployments | 21 of 21 complete | runs/ |
 | Terraform interview quiz | Complete - 12 of 12 | [Interview Answers](terraform_interview_THasanJohnson.txt) |
 | Terraform notes | In progress | lesson4a_notes.md |
 
@@ -94,8 +94,8 @@ Every run must end with destruction and an empty state list.
 | run17 | 10.190.0.0/16 | [Resource Map](runs/run17/run17_resource_map.jpg) | [Plan](runs/run17/tfplan-1797011431.txt) | Complete |
 | run18 | 10.191.0.0/16 | [Resource Map](runs/run18/run18_resource_map.jpg) | [Plan](runs/run18/tfplan-1797012656.txt) | Complete |
 | run19 | 10.192.0.0/16 | [Resource Map](runs/run19/run19_resource_map.jpg) | [Plan](runs/run19/tfplan-1797013741.txt) | Complete |
-| run20 | 10.193.0.0/16 | Pending | Pending | Pending |
-| run21 | 10.194.0.0/16 | Pending | Pending | Pending |
+| run20 | 10.193.0.0/16 | [Resource Map](runs/run20/run20_resource_map.jpg) | [Plan](runs/run20/tfplan-1797143071.txt) | Complete |
+| run21 | 10.194.0.0/16 | [Resource Map](runs/run21/run21_resource_map.jpg) | [Plan](runs/run21/tfplan-1797143834.txt) | Complete |
 
 [Deployment run log](runs/run_log.md)
 
