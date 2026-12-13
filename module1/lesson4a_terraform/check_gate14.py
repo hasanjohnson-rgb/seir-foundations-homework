@@ -17,7 +17,7 @@ def get_json(base, path):
 def contains_account(value, expected):
     if isinstance(value, dict):
         return any(
-            (key in {"account_id", "accountId", "ACCOUNT_ID"}
+            (key in {"account_id", "accountId", "ACCOUNT_ID", "account"}
              and str(item) == expected)
             or contains_account(item, expected)
             for key, item in value.items()
