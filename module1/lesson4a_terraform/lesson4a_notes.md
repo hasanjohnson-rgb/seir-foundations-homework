@@ -608,3 +608,26 @@ are complete.
 
 BAM 9.6 and 9.7 were completed with ChatGPT assistance
 for configuration, verification, and documentation.
+
+
+## Maarek Sections 12-13 - Amazon S3
+
+Completed December 14, 2026.
+
+| Section | Score | Result |
+|---|---|---|
+| 12 - Amazon S3 Introduction | 7/7 | 100% |
+| 13 - Advanced Amazon S3 | 9/9 | 100% |
+| Combined | 16/16 | 100% |
+
+Topics reviewed:
+- S3 buckets, objects, keys and security
+- Versioning and replication
+- Storage classes and lifecycle policies
+- Event notifications and analytics
+- Multipart uploads and byte-range fetches
+- Transfer Acceleration
+- Batch Operations and Storage Lens
+
+AI assistance: ChatGPT provided study notes and
+guided explanations of the quiz questions.

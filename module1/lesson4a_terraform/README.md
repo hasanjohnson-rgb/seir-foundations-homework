@@ -49,8 +49,8 @@ confirmed an empty state list and no matching AWS VPC.
 
 | Requirement | Status | Evidence |
 |---|---|---|
-| Maarek Section 12 quiz | Pending | screenshots/Maarek_Section12_quiz.jpg |
-| Maarek Section 13 quiz | Pending | screenshots/Maarek_Section13_quiz.jpg |
+| Maarek Section 12 quiz | Complete - 7/7 (100%) | screenshots/Maarek_Section12_quiz.jpg |
+| Maarek Section 13 quiz | Complete - 9/9 (100%) | screenshots/Maarek_Section13_quiz.jpg |
 | Udemy Terraform Associate Sections 3-4 | Pending | screenshots/Udemy_TFCert_Sections3-4.jpg |
 | Udemy Terraform on AWS Sections 2-3 | Pending | screenshots/Udemy_AWSTF_Sections2-3.jpg |
 | Required videos | Pending | Notes |
