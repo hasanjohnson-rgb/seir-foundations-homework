@@ -1,0 +1,83 @@
+# ==========================================
+# SEIR Foundations - Repository Protection
+# ==========================================
+
+# Terraform working directories
+.terraform/
+.terraform.d/
+terraform.tfstate.d/
+
+# Terraform state and backups
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Binary Terraform plans
+*.tfplan
+*.plan
+tfplan
+tfplan.bin
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Terraform backend configurations
+backend.hcl
+backend-runtime-policy.json
+.terraformrc
+terraform.rc
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# Preserve Terraform provider lock files
+!.terraform.lock.hcl
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+credentials.json
+*credentials*.json
+secrets.json
+secrets.yaml
+secrets.yml
+*service-account*.json
+
+# Private keys and certificates
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Python environments and cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.bootstrap-venv/
+.pytest_cache/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
