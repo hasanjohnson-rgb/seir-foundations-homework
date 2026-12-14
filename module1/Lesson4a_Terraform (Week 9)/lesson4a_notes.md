@@ -275,7 +275,7 @@ The workspace contains the six classroom Terraform
 configuration files and an immutable templates directory.
 
 The submitted script and templates are retained under
-bam9/. The script uses my local workspace and evidence
+bam9/9_3/. The script uses my local workspace and evidence
 paths, which must be adjusted for another environment.
 
 Example commands from the configured technical workspace:
@@ -289,8 +289,8 @@ The second starts the human-controlled deployment workflow.
 ### Evidence
 
 - screenshots/BAM_9.3.jpg
-- bam9/run_lab.sh
-- bam9/templates/
+- bam9/9_3/run_lab.sh
+- bam9/9_3/templates/
 - runs/run_log.md
 - runs/run01/ through runs/run05/
 
