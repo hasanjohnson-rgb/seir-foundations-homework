@@ -13,11 +13,13 @@
 - [Lesson4_VPC (Week 7)](Lesson4_VPC%20%28Week%207%29/) - 22 screenshots in screenshots/
 - [Lesson4a_Terraform (Week 8)](Lesson4a_Terraform%20%28Week%208%29/) - 4 screenshots in screenshots/
 - [Lesson4a_Terraform (Week 8.5 - Gates 1-16)](Lesson4a_Terraform%20%28Week%208.5%20-%20Gates%201-16%29/) - 6 screenshots in screenshots/
-- [Lesson4a_Terraform (Week 9)](Lesson4a_Terraform%20%28Week%209%29/) - 19 screenshots in screenshots/
+- [Lesson4a_Terraform (Week 9)](Lesson4a_Terraform%20%28Week%209%29/) - 22 screenshots in screenshots/
 
 Week 6 was a catch-up week.
 
 Week 9 deployment requirement: 21 of 21 complete.
+
+Week 9 extra-credit technical exercises: 7 of 7 complete.
 
 Original submission branches are preserved.
 This branch is an organized submission archive.

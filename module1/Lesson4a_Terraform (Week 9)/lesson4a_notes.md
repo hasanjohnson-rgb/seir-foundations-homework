@@ -544,3 +544,67 @@ Run 21 used CIDR 10.194.0.0/16.
 Each run deployed and destroyed 18 resources.
 AWS cleanup was verified and Terraform state was empty.
 All 21 assigned deployment runs are now complete.
+
+
+## BAM 9.6 - Variables and Validation
+
+Completed December 13, 2026.
+
+- Region: eu-west-1
+- VPC: bam96
+- CIDR: 10.195.0.0/16
+- Variables: vpc_name and second_octet
+- Initial deployment: 18 resources added
+- Invalid second octet of 256: rejected
+- Replacement CIDR: 10.196.0.0/16
+- Replacement plan: 16 add, 1 change, 16 destroy
+- Replacement plan was reviewed but never applied
+- Final destruction: 18 resources destroyed
+- Remaining managed resources: 0
+- Completion: 5:39 PM PST
+
+Reflection:
+
+Variables make Terraform configurations easier to reuse.
+Validation prevents unacceptable values from being used.
+Changing a network CIDR can require extensive infrastructure
+replacement, demonstrating why plans must be reviewed
+before applying changes.
+
+Evidence: screenshots/BAM_9.6.jpg
+
+
+## BAM 9.7 - Module Refactoring
+
+Completed December 13, 2026.
+
+- Region: eu-west-1
+- VPC: bam97
+- CIDR: 10.197.0.0/16
+- Initial deployment: 18 resources added
+- Files 1-5 moved into modules/network
+- Moved blocks: 18
+- Refactoring plan: 0 add, 0 change, 0 destroy
+- Refactoring apply: 0 added, 0 changed, 0 destroyed
+- Resources recorded inside module.network: 18
+- Final destruction: 18 resources destroyed
+- Remaining managed resources: 0
+- Completion: 6:01 PM PST
+
+Reflection:
+
+Modules organize infrastructure into manageable,
+reusable components. Moved blocks allow Terraform
+to recognize existing resources at new configuration
+addresses without unnecessarily destroying and
+recreating the actual infrastructure.
+
+Evidence:
+- screenshots/BAM_9.7.jpg
+- screenshots/BAM_9.7_destroy.jpg
+
+All seven Week 9 extra-credit technical exercises
+are complete.
+
+BAM 9.6 and 9.7 were completed with ChatGPT assistance
+for configuration, verification, and documentation.
