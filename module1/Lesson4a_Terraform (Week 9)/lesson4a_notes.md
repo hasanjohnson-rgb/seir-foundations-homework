@@ -631,3 +631,24 @@ Topics reviewed:
 
 AI assistance: ChatGPT provided study notes and
 guided explanations of the quiz questions.
+
+
+## December 14, 2026 - Udemy and Maarek Coursework
+
+- Maarek Section 12: 7/7 (100%).
+- Maarek Section 13: 9/9 (100%).
+- Terraform Associate Sections 3-4: 21/21 lectures checked.
+- Terraform on AWS Sections 2-3: 15/15 lectures checked.
+- All four required coursework screenshots verified.
+- Terraform Associate HCL and GitHub provider exercises validated.
+- Local Random provider workflow practiced and destroyed.
+- AWS EC2 and Apache configurations written and validated.
+- AWS execution plans successfully generated.
+- Older t2.micro instance type rejected by AWS.
+- t3.micro identified as Free Tier eligible.
+- Successful AWS Udemy deployments not confirmed.
+- No matching EC2 instances or security groups remained.
+- Personal IP removed from security group configuration.
+- Existing S3 backend preserved.
+- Redundant Terraform environment setup skipped.
+- ChatGPT assisted with exercises and documentation.

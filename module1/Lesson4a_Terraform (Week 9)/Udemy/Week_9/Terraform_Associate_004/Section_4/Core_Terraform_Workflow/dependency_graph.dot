@@ -1,0 +1,11 @@
+digraph G {
+  rankdir = "RL";
+  node [shape = rect, fontname = "sans-serif"];
+  "random_pet.db1" [label="random_pet.db1"];
+  "random_pet.web1" [label="random_pet.web1"];
+  "random_pet.web2" [label="random_pet.web2"];
+  "terraform_data.application" [label="terraform_data.application"];
+  "terraform_data.database_reference" [label="terraform_data.database_reference"];
+  "terraform_data.application" -> "terraform_data.database_reference";
+  "terraform_data.database_reference" -> "random_pet.db1";
+}
