@@ -13,7 +13,7 @@ provider "aws" {
 
 resource "aws_instance" "ec2demo" {
   ami           = "ami-077b05da33b42e8ba"
-  instance_type = "t2.micro"
+  instance_type = "t3.micro"
 
   associate_public_ip_address = false
 
