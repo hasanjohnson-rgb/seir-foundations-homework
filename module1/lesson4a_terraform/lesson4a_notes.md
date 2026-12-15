@@ -645,9 +645,51 @@ guided explanations of the quiz questions.
 - AWS execution plans successfully generated.
 - Older t2.micro instance type rejected by AWS.
 - t3.micro identified as Free Tier eligible.
-- Successful AWS Udemy deployments not confirmed.
+- Initial AWS Udemy deployment verification was outstanding; resolved later on December 14.
 - No matching EC2 instances or security groups remained.
 - Personal IP removed from security group configuration.
 - Existing S3 backend preserved.
 - Redundant Terraform environment setup skipped.
 - ChatGPT assisted with exercises and documentation.
+
+
+## December 14, 2026 - Final Udemy AWS Deployment Verification
+
+### Section 2: EC2 Command Basics
+
+- Corrected the older t2.micro instance type to t3.micro.
+- Terraform validation and planning passed.
+- Apply complete: 1 added, 0 changed, 0 destroyed.
+- Instance i-048bd4af7090bbb32 verified running.
+- AWS assigned a public IPv4 address despite the configuration requesting otherwise.
+- Destroy complete: 1 resource destroyed.
+- Final Terraform state count: 0.
+- AWS instance termination verified.
+- Completed at 7:21 PM PST.
+
+### Section 3: Apache Web Server
+
+- Successfully deployed EC2 and a dedicated security group.
+- Apply complete: 2 added, 0 changed, 0 destroyed.
+- Instance ID: i-06b1327527eb6beeb.
+- Apache installed automatically through user data.
+- Homepage: PASS.
+- Demo application: PASS.
+- Instance metadata page: PASS.
+- Initial connection timeouts resolved after server initialization.
+- Destroy complete: 2 resources destroyed.
+- Final Terraform state count: 0.
+- EC2 termination and security group deletion verified.
+- Personal IP replaced with documentation placeholder.
+- Completed at 7:29 PM PST.
+
+### Final Result
+
+- Both Udemy AWS practical deployments successful.
+- All three webpage tests passed.
+- All three temporary Terraform-managed resources destroyed.
+- No remaining managed resources in either exercise.
+- Existing class S3 backend preserved.
+- No additional deployment screenshots required.
+- ChatGPT assisted with troubleshooting and documentation.
+
