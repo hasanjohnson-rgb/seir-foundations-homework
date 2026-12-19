@@ -1,0 +1,3 @@
+output "experiment" {
+  value = aws_subnet.nonexistent.cidr_block
+}

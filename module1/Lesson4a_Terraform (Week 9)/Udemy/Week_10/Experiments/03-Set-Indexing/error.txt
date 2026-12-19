@@ -1,0 +1,9 @@
+
+Error: Invalid index
+
+  on zz-week10-experiment.tf line 2, in output "experiment":
+   2:   value = aws_security_group.web.ingress[0].protocol
+
+Elements of a set are identified only by their value and don't have any
+separate index or key to select with, so it's only possible to perform
+operations across all elements of the set.

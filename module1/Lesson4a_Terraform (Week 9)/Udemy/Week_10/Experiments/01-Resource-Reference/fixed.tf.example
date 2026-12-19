@@ -1,0 +1,3 @@
+output "experiment" {
+  value = aws_subnet.public-eu-west-1a.cidr_block
+}
