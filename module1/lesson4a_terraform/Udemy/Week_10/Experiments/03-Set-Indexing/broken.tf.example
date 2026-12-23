@@ -1,0 +1,3 @@
+output "experiment" {
+  value = aws_security_group.web.ingress[0].protocol
+}

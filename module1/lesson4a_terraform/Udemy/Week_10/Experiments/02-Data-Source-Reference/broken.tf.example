@@ -1,0 +1,3 @@
+output "experiment" {
+  value = data.aws_availability_zones.public_a.names
+}

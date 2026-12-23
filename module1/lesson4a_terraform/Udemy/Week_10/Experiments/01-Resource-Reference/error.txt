@@ -1,0 +1,8 @@
+
+Error: Reference to undeclared resource
+
+  on zz-week10-experiment.tf line 2, in output "experiment":
+   2:   value = aws_subnet.nonexistent.cidr_block
+
+A managed resource "aws_subnet" "nonexistent" has not been declared in the
+root module.

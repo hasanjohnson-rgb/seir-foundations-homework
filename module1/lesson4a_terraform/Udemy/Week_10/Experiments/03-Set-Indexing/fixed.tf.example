@@ -1,0 +1,3 @@
+output "experiment" {
+  value = [for rule in aws_security_group.web.ingress : rule.protocol]
+}
