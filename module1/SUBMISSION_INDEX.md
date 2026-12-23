@@ -15,6 +15,12 @@
 - [Lesson4a_Terraform (Week 8.5 - Gates 1-16)](Lesson4a_Terraform%20%28Week%208.5%20-%20Gates%201-16%29/) - 6 screenshots in screenshots/
 - [Lesson4a_Terraform (Week 9)](Lesson4a_Terraform%20%28Week%209%29/) - 22 screenshots in screenshots/
 
+- [Week 10 — Udemy and class exercises](Lesson4a_Terraform%20%28Week%209%29/Udemy/Week_10/)
+- [Week 11 — S3 static website](lesson4b_github_actions/S3-Static-Site/)
+- [Lesson 4B — GitHub Actions (separate repository)](https://github.com/hasanjohnson-rgb/actions-practice-12-22-26)
+
+Week 11 reuses the previously completed Terraform Cert Sections 5–6 and AWS TF Section 4 in the Week 10 Udemy folder.
+
 Week 6 was a catch-up week.
 
 Week 9 deployment requirement: 21 of 21 complete.
