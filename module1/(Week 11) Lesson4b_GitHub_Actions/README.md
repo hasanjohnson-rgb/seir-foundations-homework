@@ -10,7 +10,7 @@
 
 | Requirement | Status |
 |---|---|
-| Seven GitHub Actions runs | Pending: 0/7 |
+| Seven GitHub Actions runs | 7/7 technically complete; spotter verification pending |
 | S3 static website | Built, tested, destroyed; evidence review pending |
 | Terraform Cert Sections 5–6 | Coding previously completed |
 | AWS Terraform Section 4 | Coding previously completed |
@@ -29,10 +29,34 @@
 
 | Run | Date | Repo URL | State key | Stamp | Spotter | VPC ID | Destroyed? |
 |---|---|---|---|---|---|---|---|
-| 01 | | | | | | | |
-| 02 | | | | | | | |
-| 03 | | | | | | | |
-| 04 | | | | | | | |
-| 05 | | | | | | | |
-| 06 | | | | | | | |
-| 07 | | | | | | | |
+| 01 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run01-THJ) | `wk11/run01/terraform.tfstate` | 19:06 PST | Pending | `vpc-0075515dd4b621a2a` | Yes |
+| 02 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run02-THJ) | `wk11/run02/terraform.tfstate` | 20:16 PST | Not individually required | `vpc-0e410211b94851ee0` | Yes |
+| 03 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run03-THJ) | `wk11/run03/terraform.tfstate` | 20:35 PST | Not individually required | `vpc-02c3607bead29b64d` | Yes |
+| 04 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run04-THJ) | `wk11/run04/terraform.tfstate` | 20:54 PST | Not individually required | `vpc-0c11e1c48ade62cd4` | Yes |
+| 05 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run05-THJ) | `wk11/run05/terraform.tfstate` | 21:12 PST | Not individually required | `vpc-0655230b46720bf57` | Yes |
+| 06 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run06-THJ) | `wk11/run06/terraform.tfstate` | 21:26 PST | Not individually required | `vpc-0135d83cfb4415f16` | Yes |
+| 07 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run07-THJ) | `wk11/run07/terraform.tfstate` | 21:37 PST | Not individually required | `vpc-0ed34a2572254fbc8` | Yes |
+
+## Pipeline Evidence Links
+
+| Run | Commit | Deploy workflow | Destroy workflow | Screenshots |
+|---|---|---|---|---|
+| 01 | [377537b](https://github.com/hasanjohnson-rgb/wk11-run01-THJ/commit/377537b) | [Success](https://github.com/hasanjohnson-rgb/wk11-run01-THJ/actions/runs/51716629658) | [Success](https://github.com/hasanjohnson-rgb/wk11-run01-THJ/actions/runs/51719057288) | [4 screenshots](runs/run01/) |
+| 02 | [df79dae](https://github.com/hasanjohnson-rgb/wk11-run02-THJ/commit/df79dae) | [Success](https://github.com/hasanjohnson-rgb/wk11-run02-THJ/actions/runs/51723412257) | [Success](https://github.com/hasanjohnson-rgb/wk11-run02-THJ/actions/runs/51724754076) | [4 screenshots](runs/run02/) |
+| 03 | [fd6a32b](https://github.com/hasanjohnson-rgb/wk11-run03-THJ/commit/fd6a32b) | [Success](https://github.com/hasanjohnson-rgb/wk11-run03-THJ/actions/runs/51725776339) | [Success](https://github.com/hasanjohnson-rgb/wk11-run03-THJ/actions/runs/51726980936) | [4 screenshots](runs/run03/) |
+| 04 | [36d8419](https://github.com/hasanjohnson-rgb/wk11-run04-THJ/commit/36d8419) | [Success](https://github.com/hasanjohnson-rgb/wk11-run04-THJ/actions/runs/51728164383) | [Success](https://github.com/hasanjohnson-rgb/wk11-run04-THJ/actions/runs/51728882129) | [4 screenshots](runs/run04/) |
+| 05 | [d190290](https://github.com/hasanjohnson-rgb/wk11-run05-THJ/commit/d190290) | [Success](https://github.com/hasanjohnson-rgb/wk11-run05-THJ/actions/runs/51730302114) | [Success](https://github.com/hasanjohnson-rgb/wk11-run05-THJ/actions/runs/51731299827) | [4 screenshots](runs/run05/) |
+| 06 | [c234b23](https://github.com/hasanjohnson-rgb/wk11-run06-THJ/commit/c234b23) | [Success](https://github.com/hasanjohnson-rgb/wk11-run06-THJ/actions/runs/51732090012) | [Success](https://github.com/hasanjohnson-rgb/wk11-run06-THJ/actions/runs/51732724693) | [4 screenshots](runs/run06/) |
+| 07 | [dc42b2f](https://github.com/hasanjohnson-rgb/wk11-run07-THJ/commit/dc42b2f) | [Success](https://github.com/hasanjohnson-rgb/wk11-run07-THJ/actions/runs/51733485387) | [Success](https://github.com/hasanjohnson-rgb/wk11-run07-THJ/actions/runs/51734269019) | [4 screenshots](runs/run07/) |
+
+## AWS Cleanup Verification
+
+Verified on December 24, 2026 (Pacific Time).
+
+- Seven successful Terraform plan and apply pipelines.
+- Seven successful Terraform destroy workflows.
+- All seven VPC deletions independently verified using AWS CLI.
+- All 28 screenshot files accounted for.
+- Temporary GitHub Actions IAM access key deleted.
+- Terraform S3 state bucket preserved in eu-west-1.
+- Spotter and interview requirements remain pending.
