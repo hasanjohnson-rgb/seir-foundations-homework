@@ -29,6 +29,8 @@ verified deployment and destruction evidence.
 | 8 | Terraform | [Lesson 4a](module1/Lesson4a_Terraform%20%28Week%208%29/) |
 | 8.5 | Terraform Gates 1-16 | [Special Lab](module1/Lesson4a_Terraform%20%28Week%208.5%20-%20Gates%201-16%29/) |
 | 9 | Build, Check, Destroy | [Week 9](module1/Lesson4a_Terraform%20%28Week%209%29/) |
+| 10 | Terraform Udemy and Classwork | [Week 10](module1/Lesson4a_Terraform%20%28Week%2010%29/) |
+| 11 | GitHub Actions with Terraform | [Week 11](module1/Lesson4b_GitHub_Actions%20%28Week%2011%29/) |
 
 Week 8.5 is an organizational designation for the special lab.
 
