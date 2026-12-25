@@ -3,7 +3,7 @@
 ## Results
 
 - Website region: us-west-2
-- Remote state region: us-east-1
+- Remote state region: eu-west-1
 - AWS provider tested: 6.75.0
 - Resources created: 9
 - Website objects uploaded: 5
@@ -53,3 +53,20 @@
 - [Completed GitHub Actions Lab](https://github.com/hasanjohnson-rgb/actions-practice-12-22-26)
 
 The website was destroyed after successful testing.
+
+## Week 11 Final Verification
+
+- State key: `wk11/s3-site/terraform.tfstate`
+- Owner default tag: Chewbacca
+- Deployment: 9 added, 0 changed, 0 destroyed
+- Header update: 0 added, 1 changed, 0 destroyed
+- Final destroy: 9 destroyed
+- Terraform state empty
+
+### Final Assignment Evidence
+
+- [Apply](../screenshots/s3_site_apply.jpg)
+- [Live website](../screenshots/s3_site_live.jpg)
+- [Error page](../screenshots/s3_site_error.jpg)
+- [Plan and destruction](../screenshots/s3_site_destroy.jpg)
+- [Section 7 written answers](../lesson4b_notes.md)

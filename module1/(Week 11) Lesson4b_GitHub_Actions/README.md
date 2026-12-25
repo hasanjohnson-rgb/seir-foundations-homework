@@ -11,7 +11,7 @@
 | Requirement | Status |
 |---|---|
 | Seven GitHub Actions runs | 7/7 technically complete; spotter verification pending |
-| S3 static website | Built, tested, destroyed; evidence review pending |
+| S3 static website | Complete: built, tested, personalized, destroyed, documented |
 | Terraform Cert Sections 5–6 | Coding previously completed |
 | AWS Terraform Section 4 | Coding previously completed |
 | CI/CD interview and spotter work | Pending |
@@ -60,3 +60,23 @@ Verified on December 24, 2026 (Pacific Time).
 - Temporary GitHub Actions IAM access key deleted.
 - Terraform S3 state bucket preserved in eu-west-1.
 - Spotter and interview requirements remain pending.
+
+## S3 Static Website — Section 7
+
+- Website region: us-west-2.
+- Remote state region: eu-west-1.
+- State key: `wk11/s3-site/terraform.tfstate`.
+- Single deployment: 9 resources added.
+- Invert Colors button and custom error page tested.
+- Homepage personalized with student name and Week 11.
+- Header change: 0 added, 1 changed, 0 destroyed.
+- Final destruction: 9 resources destroyed.
+- Remaining managed website resources: 0.
+
+### Evidence
+
+- [Successful deployment](screenshots/s3_site_apply.jpg)
+- [Personalized website](screenshots/s3_site_live.jpg)
+- [Custom error page](screenshots/s3_site_error.jpg)
+- [Header change and destruction](screenshots/s3_site_destroy.jpg)
+- [Written answers](lesson4b_notes.md)
