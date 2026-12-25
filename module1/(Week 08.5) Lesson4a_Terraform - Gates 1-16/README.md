@@ -1,4 +1,4 @@
-# Lesson4a_Terraform (Week 8.5 - Gates 1-16)
+# (Week 08.5) Lesson4a_Terraform - Gates 1-16
 
 Student: Dr. T. Hasan Johnson
 Instructor: Theo

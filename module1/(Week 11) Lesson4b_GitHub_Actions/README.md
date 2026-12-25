@@ -21,7 +21,7 @@
 ## Existing Work
 
 - [S3 Static Website](s3-static-site/)
-- [Week 10 Terraform exercises](../Lesson4a_Terraform%20%28Week%2010%29/)
+- [Week 10 Terraform exercises](../%28Week%2010%29%20Lesson4a_Terraform/)
 - [December 21 GitOps Lab](https://github.com/hasanjohnson-rgb/terraform-github-actions-lab-12-21-26)
 - [December 22 Actions Practice Lab](https://github.com/hasanjohnson-rgb/actions-practice-12-22-26)
 

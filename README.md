@@ -19,18 +19,18 @@ verified deployment and destruction evidence.
 
 | Week | Subject | Assignment |
 |---|---|---|
-| 1 | Foundations | [Lab 0](module1/Lab0_Basics%20%28Week%201%29/) |
-| 2 | Foundations Continued | [Lab 0.5](module1/Lab0.5_Basics_Contd%20%28Week%202%29/) |
-| 3 | Amazon EC2 | [Lesson 1](module1/Lesson1_EC2%20%28Week%203%29/) |
-| 4 | Slack | [Lesson 2](module1/Lesson2_Slack%20%28Week%204%29/) |
-| 5 | Jira | [Lesson 3](module1/Lesson3_Jira%20%28Week%205%29/) |
+| 1 | Foundations | [Lab 0](module1/%28Week%2001%29%20Lab0_Basics/) |
+| 2 | Foundations Continued | [Lab 0.5](module1/%28Week%2002%29%20Lab0.5_Basics_Contd/) |
+| 3 | Amazon EC2 | [Lesson 1](module1/%28Week%2003%29%20Lesson1_EC2/) |
+| 4 | Slack | [Lesson 2](module1/%28Week%2004%29%20Lesson2_Slack/) |
+| 5 | Jira | [Lesson 3](module1/%28Week%2005%29%20Lesson3_Jira/) |
 | 6 | Catch-up Week | — |
-| 7 | Virtual Private Cloud | [Lesson 4](module1/Lesson4_VPC%20%28Week%207%29/) |
-| 8 | Terraform | [Lesson 4a](module1/Lesson4a_Terraform%20%28Week%208%29/) |
-| 8.5 | Terraform Gates 1-16 | [Special Lab](module1/Lesson4a_Terraform%20%28Week%208.5%20-%20Gates%201-16%29/) |
-| 9 | Build, Check, Destroy | [Week 9](module1/Lesson4a_Terraform%20%28Week%209%29/) |
-| 10 | Terraform Udemy and Classwork | [Week 10](module1/Lesson4a_Terraform%20%28Week%2010%29/) |
-| 11 | GitHub Actions with Terraform | [Week 11](module1/Lesson4b_GitHub_Actions%20%28Week%2011%29/) |
+| 7 | Virtual Private Cloud | [Lesson 4](module1/%28Week%2007%29%20Lesson4_VPC/) |
+| 8 | Terraform | [Lesson 4a](module1/%28Week%2008%29%20Lesson4a_Terraform/) |
+| 8.5 | Terraform Gates 1-16 | [Special Lab](module1/%28Week%2008.5%29%20Lesson4a_Terraform%20-%20Gates%201-16/) |
+| 9 | Build, Check, Destroy | [Week 9](module1/%28Week%2009%29%20Lesson4a_Terraform/) |
+| 10 | Terraform Udemy and Classwork | [Week 10](module1/%28Week%2010%29%20Lesson4a_Terraform/) |
+| 11 | GitHub Actions with Terraform | [Week 11](module1/%28Week%2011%29%20Lesson4b_GitHub_Actions/) |
 
 Week 8.5 is an organizational designation for the special lab.
 

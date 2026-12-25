@@ -5,19 +5,19 @@
 
 ## Assignments in Chronological Order
 
-- [Lab0_Basics (Week 1)](Lab0_Basics%20%28Week%201%29/) - 6 screenshots in screenshots/
-- [Lab0.5_Basics_Contd (Week 2)](Lab0.5_Basics_Contd%20%28Week%202%29/) - 5 screenshots in screenshots/
-- [Lesson1_EC2 (Week 3)](Lesson1_EC2%20%28Week%203%29/) - 25 screenshots in screenshots/
-- [Lesson2_Slack (Week 4)](Lesson2_Slack%20%28Week%204%29/) - 6 screenshots in screenshots/
-- [Lesson3_Jira (Week 5)](Lesson3_Jira%20%28Week%205%29/) - 14 screenshots in screenshots/
-- [Lesson4_VPC (Week 7)](Lesson4_VPC%20%28Week%207%29/) - 22 screenshots in screenshots/
-- [Lesson4a_Terraform (Week 8)](Lesson4a_Terraform%20%28Week%208%29/) - 4 screenshots in screenshots/
-- [Lesson4a_Terraform (Week 8.5 - Gates 1-16)](Lesson4a_Terraform%20%28Week%208.5%20-%20Gates%201-16%29/) - 6 screenshots in screenshots/
-- [Lesson4a_Terraform (Week 9)](Lesson4a_Terraform%20%28Week%209%29/) - 22 screenshots in screenshots/
+- [(Week 01) Lab0_Basics](%28Week%2001%29%20Lab0_Basics/) - 6 screenshots in screenshots/
+- [(Week 02) Lab0.5_Basics_Contd](%28Week%2002%29%20Lab0.5_Basics_Contd/) - 5 screenshots in screenshots/
+- [(Week 03) Lesson1_EC2](%28Week%2003%29%20Lesson1_EC2/) - 25 screenshots in screenshots/
+- [(Week 04) Lesson2_Slack](%28Week%2004%29%20Lesson2_Slack/) - 6 screenshots in screenshots/
+- [(Week 05) Lesson3_Jira](%28Week%2005%29%20Lesson3_Jira/) - 14 screenshots in screenshots/
+- [(Week 07) Lesson4_VPC](%28Week%2007%29%20Lesson4_VPC/) - 22 screenshots in screenshots/
+- [(Week 08) Lesson4a_Terraform](%28Week%2008%29%20Lesson4a_Terraform/) - 4 screenshots in screenshots/
+- [(Week 08.5) Lesson4a_Terraform - Gates 1-16](%28Week%2008.5%29%20Lesson4a_Terraform%20-%20Gates%201-16/) - 6 screenshots in screenshots/
+- [(Week 09) Lesson4a_Terraform](%28Week%2009%29%20Lesson4a_Terraform/) - 22 screenshots in screenshots/
 
-- [Lesson4a_Terraform (Week 10)](Lesson4a_Terraform%20%28Week%2010%29/)
-- [Lesson4b_GitHub_Actions (Week 11)](Lesson4b_GitHub_Actions%20%28Week%2011%29/)
-  - [S3 Static Website](Lesson4b_GitHub_Actions%20%28Week%2011%29/s3-static-site/)
+- [(Week 10) Lesson4a_Terraform](%28Week%2010%29%20Lesson4a_Terraform/)
+- [(Week 11) Lesson4b_GitHub_Actions](%28Week%2011%29%20Lesson4b_GitHub_Actions/)
+  - [S3 Static Website](%28Week%2011%29%20Lesson4b_GitHub_Actions/s3-static-site/)
 - [Lesson 4B — GitHub Actions (separate repository)](https://github.com/hasanjohnson-rgb/actions-practice-12-22-26)
 
 Week 11 reuses the previously completed Terraform Cert Sections 5–6 and AWS TF Section 4 in the Week 10 Udemy folder.
