@@ -12,8 +12,8 @@
 |---|---|
 | Seven GitHub Actions runs | 7/7 technically complete; spotter verification pending |
 | S3 static website | Complete: built, tested, personalized, destroyed, documented |
-| Terraform Cert Sections 5–6 | Coding previously completed |
-| AWS Terraform Section 4 | Coding previously completed |
+| Terraform Cert Sections 5–6 | Complete: code and evidence included |
+| AWS Terraform Section 4 | Complete: code and evidence included |
 | CI/CD interview and spotter work | Pending |
 | Maarek Sections 8 and 11 | Pending verification |
 | BAM 11 extra credit | Pending |
@@ -80,3 +80,16 @@ Verified on December 24, 2026 (Pacific Time).
 - [Custom error page](screenshots/s3_site_error.jpg)
 - [Header change and destruction](screenshots/s3_site_destroy.jpg)
 - [Written answers](lesson4b_notes.md)
+
+## Udemy Terraform Coursework
+
+Previously completed Week 10 source code is preserved in the
+Week 10 folder and copied into the required Week 11 structure.
+
+| Coursework | Source code | Lecture evidence | Execution evidence |
+|---|---|---|---|
+| Terraform Certification Sections 5–6 | [Code](udemy/tf_cert/) | [Completed lectures](screenshots/Udemy_TFCert_Sections5-6.jpg) | [Execution](screenshots/Udemy_TFCert_run.jpg) |
+| AWS Terraform Section 4 | [Code](udemy/aws_tf/) | [Completed lectures](screenshots/Udemy_AWSTF_Section4.jpg) | [Execution](screenshots/Udemy_AWSTF_run.jpg) |
+
+New execution evidence was collected using a local random-pet
+exercise and an AWS Terraform plan without redeploying EC2 resources.
