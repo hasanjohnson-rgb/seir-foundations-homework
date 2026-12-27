@@ -16,7 +16,7 @@
 | AWS Terraform Section 4 | Complete: code and evidence included |
 | CI/CD interview and spotter work | Pending |
 | Maarek Sections 8 and 11 | Pending verification |
-| BAM 11 extra credit | Pending |
+| BAM 11 extra credit | BAM 11.9 and 11.10 complete |
 
 ## Existing Work
 
@@ -93,3 +93,15 @@ Week 10 folder and copied into the required Week 11 structure.
 
 New execution evidence was collected using a local random-pet
 exercise and an AWS Terraform plan without redeploying EC2 resources.
+
+## BAM 11 YAML Extra Credit
+
+| Assignment | Evidence | Status |
+|---|---|---|
+| BAM 11.9 — YAML food table | [Code](food.yml), [Validation](bam11/screenshots/yaml_food.jpg) | Complete |
+| BAM 11.10 — Six YAML drills | [Drill notes](drills_THasanJohnson.md), [History](bam11/screenshots/yaml_history.jpg) | Complete |
+| BAM 11.10 — Report job | [Workflow](bam11/practice.yml), [Evidence](bam11/screenshots/yaml_new_job.jpg) | Complete |
+
+- [YAML practice repository](https://github.com/hasanjohnson-rgb/wk11-yaml-THJ)
+- [Successful three-job pipeline](https://github.com/hasanjohnson-rgb/wk11-yaml-THJ/actions/runs/52047092646)
+- No AWS resources created during either BAM.

@@ -1,0 +1,46 @@
+name: YAML Practice
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: "Check Stage #1"
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: List Files
+        run: ls -la
+
+  deploy:
+    name: "Pretend Deploy Stage"
+    runs-on: ubuntu-24.04
+    needs: check
+
+    steps:
+      - name: Say Hello
+        run: echo "Status is ready"
+
+      - name: Show Who Pushed
+        run: echo "Pushed by ${{ github.actor }}"
+
+  report:
+    name: "Report | 2026-12-26 18:51 PST"
+    runs-on: ubuntu-24.04
+    needs: deploy
+
+    steps:
+      - name: Print Workflow Details
+        run: |
+          echo "Run number: $GITHUB_RUN_NUMBER"
+          echo "Branch: $GITHUB_REF_NAME"
+          echo "Pushed by: $GITHUB_ACTOR"
+          date -u
