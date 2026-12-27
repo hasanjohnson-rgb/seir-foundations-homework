@@ -1,0 +1,50 @@
+SPOTTER AND GROUP LOG — Dr. T. Hasan Johnson
+
+PART 1: MY SPOTTER
+
+Spotter: Ben Tucker
+
+Run checked for me:
+Run 01 | December 25, 2026
+Commit: 377537bab98c7a90089c71b63b796a34015f1d2e
+Result: All good.
+Repository, commit, state key, stamped job names,
+and successful deployment and destruction verified.
+Initialed screenshot: runs/run01/run01_spotter.jpg
+
+Run I checked for Ben:
+Run 01 | December 25, 2026, approximately 8:49 PM PST
+Commit: 05a999c522560a93d05e6c0c0e0146d6ff4526dc
+Repository: Bruceleeroy83/wk11-run01-BT
+Initialed commit-history screenshot and overview sent.
+
+PART 2: MY GROUP
+
+To be completed by student after group interviews.
+
+Group members:
+Session 1:
+Session 2:
+Questions covered:
+
+PART 3: WHAT HAPPENED
+
+What I learned:
+Ben's verification demonstrated the value of an
+independent review of the commit history. His check
+confirmed that the backend state key and stamped job
+names matched my work. It also reinforced the need
+to verify deployment and destruction separately.
+
+What I helped Ben with:
+I reviewed his Run 01 repository and commit history.
+I prepared a screenshot containing my initials and
+the date. I sent him the screenshot and verification
+overview for his homework evidence.
+
+Where we got stuck:
+I initially needed clarification about the spotter
+process. Reviewing the commit history and comparing
+verification requirements helped clarify the task.
+
+Group discussion reflections: Pending.

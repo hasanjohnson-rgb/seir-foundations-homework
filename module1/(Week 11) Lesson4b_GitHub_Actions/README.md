@@ -10,11 +10,11 @@
 
 | Requirement | Status |
 |---|---|
-| Seven GitHub Actions runs | 7/7 technically complete; spotter verification pending |
+| Seven GitHub Actions runs | 7/7 complete; spotter verification received |
 | S3 static website | Complete: built, tested, personalized, destroyed, documented |
 | Terraform Cert Sections 5–6 | Complete: code and evidence included |
 | AWS Terraform Section 4 | Complete: code and evidence included |
-| CI/CD interview and spotter work | Pending |
+| CI/CD interview and spotter work | Spotter check complete; group interview pending |
 | Maarek Sections 8 and 11 | Pending verification |
 | BAM 11 extra credit | BAM 11.9 and 11.10 complete |
 
@@ -29,7 +29,7 @@
 
 | Run | Date | Repo URL | State key | Stamp | Spotter | VPC ID | Destroyed? |
 |---|---|---|---|---|---|---|---|
-| 01 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run01-THJ) | `wk11/run01/terraform.tfstate` | 19:06 PST | Pending | `vpc-0075515dd4b621a2a` | Yes |
+| 01 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run01-THJ) | `wk11/run01/terraform.tfstate` | 19:06 PST | Ben Tucker | `vpc-0075515dd4b621a2a` | Yes |
 | 02 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run02-THJ) | `wk11/run02/terraform.tfstate` | 20:16 PST | Not individually required | `vpc-0e410211b94851ee0` | Yes |
 | 03 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run03-THJ) | `wk11/run03/terraform.tfstate` | 20:35 PST | Not individually required | `vpc-02c3607bead29b64d` | Yes |
 | 04 | 2026-12-24 | [Repository](https://github.com/hasanjohnson-rgb/wk11-run04-THJ) | `wk11/run04/terraform.tfstate` | 20:54 PST | Not individually required | `vpc-0c11e1c48ade62cd4` | Yes |
@@ -59,7 +59,7 @@ Verified on December 24, 2026 (Pacific Time).
 - All 28 screenshot files accounted for.
 - Temporary GitHub Actions IAM access key deleted.
 - Terraform S3 state bucket preserved in eu-west-1.
-- Spotter and interview requirements remain pending.
+- Spotter check complete; group interview documentation pending.
 
 ## S3 Static Website — Section 7
 
@@ -105,3 +105,33 @@ exercise and an AWS Terraform plan without redeploying EC2 resources.
 - [YAML practice repository](https://github.com/hasanjohnson-rgb/wk11-yaml-THJ)
 - [Successful three-job pipeline](https://github.com/hasanjohnson-rgb/wk11-yaml-THJ/actions/runs/52047092646)
 - No AWS resources created during either BAM.
+
+## Section 12 Evidence Checklist
+
+| Requirement | Evidence | Status |
+|---|---|---|
+| Maarek Section 8 quiz | screenshots/ | Pending |
+| Maarek Section 11 quiz | screenshots/ | Pending |
+| Terraform Cert Sections 5–6 | [Code and evidence](udemy/tf_cert/) | Complete |
+| AWS Terraform Section 4 | [Code and evidence](udemy/aws_tf/) | Complete |
+| Week 7 | [Archive](../%28Week%2007%29%20Lesson4_VPC/) | Technical evidence archived |
+| Week 8 | [Archive](../%28Week%2008%29%20Lesson4a_Terraform/) | Technical evidence archived |
+| Week 9 | [Archive](../%28Week%2009%29%20Lesson4a_Terraform/) | 21 runs and BAM evidence archived |
+| S3 website | [Evidence](s3-static-site/) | Complete |
+| Four S3 questions | [Answers](lesson4b_notes.md) | Complete |
+| Seven pipelines | [Runs](runs/) | Complete |
+| Spotter verification | [Ben Tucker's screenshot](runs/run01/run01_spotter.jpg) | Complete |
+| Run evidence table | Above | Complete |
+| CI/CD interview | [Interview template](cicd_interview_THasanJohnson.txt) | Pending |
+| Spotter and group log | [Log](spotter_THasanJohnson.txt) | Spotter recorded; group pending |
+| Spotter outreach evidence | Not applicable | Not needed |
+
+- Spotter checked Run 01.
+- Group quiz questions: awaiting student documentation.
+- Previously completed Terraform coursework preserved.
+- Remaining quizzes, group interviews, and required
+  reading/video confirmations are student-managed.
+- S3 website destroyed; Terraform website state empty.
+- All seven pipeline VPC deletions verified.
+- Temporary Week 11 IAM access key deleted.
+- Submission deadline: January 5, 2027, 9 AM Pacific.
