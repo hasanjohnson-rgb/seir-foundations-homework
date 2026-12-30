@@ -1,0 +1,15 @@
+Food:
+  Fruit: [Apple, Banana, Orange]
+  Vegetables: [Carrot, Pea, Spinach]
+  Meat: [Chicken, Beef, Pork]
+
+Food_rows:
+  - Fruit: Apple
+    Vegetables: Carrot
+    Meat: Chicken
+  - Fruit: Banana
+    Vegetables: Pea
+    Meat: Beef
+  - Fruit: Orange
+    Vegetables: Spinach
+    Meat: Pork

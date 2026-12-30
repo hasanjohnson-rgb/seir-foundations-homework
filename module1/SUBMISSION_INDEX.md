@@ -15,7 +15,8 @@
 - [Week 8.5 — Gates 1–16](lesson4a_terraform/week_8_5_gates_1-16/)
 - [Week 9 — Terraform homework](lesson4a_terraform/README.md)
 - [Week 10 — Udemy and class exercises](lesson4a_terraform/Udemy/Week_10/)
-- [Week 11 — S3 static website](lesson4b_github_actions/S3-Static-Site/)
+- [Week 11 — GitHub Actions with Terraform](lesson4b_github_actions/)
+  - [S3 static website](lesson4b_github_actions/s3-static-site/)
 - [Lesson 4B — GitHub Actions (separate repository)](https://github.com/hasanjohnson-rgb/actions-practice-12-22-26)
 
 Week 11 reuses the previously completed Terraform Cert Sections 5–6 and AWS TF Section 4 in the Week 10 Udemy folder.

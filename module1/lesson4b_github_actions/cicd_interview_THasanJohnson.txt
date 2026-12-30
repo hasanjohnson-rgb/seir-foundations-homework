@@ -1,0 +1,96 @@
+CI/CD INTERVIEW QUIZ — Dr. T. Hasan Johnson
+STATUS: Awaiting student and group completion.
+My group:
+
+Q1: Explain CI, continuous delivery, and GitOps.
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+
+Q2: Explain workflow, event, job, step, and runner.
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+
+Q3: Compare GitHub Actions and Jenkins.
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+
+Q4: How is the saved Terraform plan passed to apply?
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+Doc link:
+
+Q5: How does the pipeline authenticate with AWS?
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+Doc link:
+
+Q6: What happens if the S3 backend is removed?
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+Doc link:
+
+Q7: What happens when two teammates push concurrently?
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+Doc link:
+
+Q8: How do you diagnose a failed pipeline?
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+Doc link:
+
+Q9: How do you safely modify an unfamiliar workflow?
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+Doc link:
+
+Q10: How does OIDC replace stored AWS credentials?
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+Doc link:
+
+Q11: Why pin GitHub Actions to a full commit SHA?
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+Doc link:
+
+Q12: Design a dev, staging, and production pipeline.
+Asked by:
+Also there:
+Follow-up question I got:
+Answer:
+Sources:
+Doc link:
