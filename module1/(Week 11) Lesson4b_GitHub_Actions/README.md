@@ -118,13 +118,25 @@ The screenshots already captured are retained in [the BAM evidence folder](bam11
 | 11.4 — GitHub approval gate | Spotter-dependent; pending | — |
 | 11.5 — Jira plan posting | Two automated Jira tickets created; lab VPC and temporary key removed | [Jira evidence](bam11/screenshots/BAM_11.5.jpg), [Repository](https://github.com/hasanjohnson-rgb/wk11-bam5-THJ) |
 | 11.6 — Slack control room | Apply approved, another apply rejected, investigation demonstrated, destroy approved; exact four-run sequence not fully evidenced | [Slack and GitHub screenshots](bam11/screenshots/), [Repository](https://github.com/hasanjohnson-rgb/wk11-bam6-THJ) |
-| 11.7 — OIDC | Main-branch login and deployment succeeded, non-main branch refused, IAM role and provider removed; evidence retained as separate images | [Deploy](bam11/screenshots/BAM_11.7_deploy.jpg), [Refused branch](bam11/screenshots/BAM_11.7_not_main.jpg), [Cleanup](bam11/screenshots/BAM_11.7_cleanup.jpg), [Repository](https://github.com/hasanjohnson-rgb/wk11-bam7-THJ) |
-| 11.8 — PR security scan | Red-to-green scan and review plan completed; spotter review, merge and final destroy pending | [Red](bam11/screenshots/BAM_11.8a.jpg), [Green PR](bam11/screenshots/BAM_11.8b_PR.jpg), [Plan](bam11/screenshots/BAM_11.8b_plan.jpg), [Pull request](https://github.com/hasanjohnson-rgb/wk11-bam8-THJ/pull/1) |
+| 11.7 — OIDC | Main-branch login and deployment succeeded, non-main branch refused, IAM role and provider removed; combined evidence completed | [Combined evidence](bam11/screenshots/BAM_11.7.jpg), [Refused branch](bam11/screenshots/BAM_11.7_not_main.jpg), [Cleanup](bam11/screenshots/BAM_11.7_cleanup.jpg), [Repository](https://github.com/hasanjohnson-rgb/wk11-bam7-THJ) |
+| 11.8 — PR security scan | Red-to-green scan, spotter review, merge, deployment, destruction and credential cleanup completed | [Red](bam11/screenshots/BAM_11.8a.jpg), [Combined evidence](bam11/screenshots/BAM_11.8b.jpg), [Spotter review](bam11/screenshots/BAM_11.8_spotter.jpg), [Pull request](https://github.com/hasanjohnson-rgb/wk11-bam8-THJ/pull/1) |
 | 11.9 — YAML food | Completed | [YAML](food.yml), [PASS](bam11/screenshots/yaml_food.jpg) |
 | 11.10 — YAML drills | Completed | [Drill notes](drills_THasanJohnson.md), [History](bam11/screenshots/yaml_history.jpg), [New job](bam11/screenshots/yaml_new_job.jpg) |
 | 11.11 — Pipeline drills | Four failed pipelines repaired, resources destroyed and temporary key removed | [Drill notes](drills_THasanJohnson.md), [History](bam11/screenshots/drills_history.jpg), [Cleanup](bam11/screenshots/drills_cleanup.jpg), [Repository](https://github.com/hasanjohnson-rgb/wk11-drills-THJ) |
 
-No additional optional drills are planned. BAM screenshots are retained as captured; some required composite filenames have not been assembled.
+No additional optional drills are planned.
+
+- [Archived BAM source code](bam11/)
+- [BAM written reflections](lesson4b_notes.md)
+- BAM 11.7 and 11.8 composite evidence is complete.
+- BAM 11.8 [post-merge deployment](https://github.com/hasanjohnson-rgb/wk11-bam8-THJ/actions/runs/52677096775)
+  and [destruction](https://github.com/hasanjohnson-rgb/wk11-bam8-THJ/actions/runs/52677351295) succeeded.
+- BAM 11.8 Terraform state is empty, the VPC is gone, and temporary
+  AWS access keys were removed.
+- BAM 11.6 retains its available evidence; the exact four-run
+  sequence was not fully demonstrated.
+- Account numbers in archived configuration copies are masked.
+  Original execution workspaces are preserved.
 
 ## Section 12 Evidence Checklist
 

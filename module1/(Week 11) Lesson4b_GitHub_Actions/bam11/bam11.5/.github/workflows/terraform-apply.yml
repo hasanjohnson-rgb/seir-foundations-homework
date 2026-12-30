@@ -1,0 +1,110 @@
+name: Deploy Infrastructure with Terraform
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    name: Terraform Plan
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v6.3.3
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+          mask-aws-account-id: true
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_version: latest
+          terraform_wrapper: false
+
+      - name: Terraform Format Check
+        run: terraform fmt -check -recursive
+
+      - name: Terraform Init
+        env:
+          TF_STATE_BUCKET: ${{ secrets.TF_STATE_BUCKET }}
+        run: terraform init -input=false -backend-config="bucket=$TF_STATE_BUCKET"
+
+      - name: Terraform Validate
+        run: terraform validate
+
+      - name: Terraform Plan
+        run: terraform plan -input=false -no-color -out=tfplan
+
+      - name: Post Plan to Jira
+        env:
+          JIRA_SITE_URL: ${{ secrets.JIRA_SITE_URL }}
+          JIRA_EMAIL: ${{ secrets.JIRA_EMAIL }}
+          JIRA_API_TOKEN: ${{ secrets.JIRA_API_TOKEN }}
+          JIRA_PROJECT: ${{ vars.JIRA_PROJECT }}
+        run: |
+          PLAN_TXT="network-plan-$(date +%s).txt"
+          terraform show -no-color tfplan > "$PLAN_TXT"
+          export AWS_ACCOUNT_ID="$(aws sts get-caller-identity --query Account --output text)"
+          python3 -c 'import os,sys; from pathlib import Path; p=Path(sys.argv[1]); p.write_text(p.read_text().replace(os.environ["AWS_ACCOUNT_ID"], "ACCOUNT_ID"))' "$PLAN_TXT"
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet requests python-dotenv
+          .venv/bin/python scripts/tfplan_to_jira.py \
+            --project "$JIRA_PROJECT" \
+            --plan-txt "$PLAN_TXT" \
+            --why "Week 11: push by $GITHUB_ACTOR, commit ${GITHUB_SHA:0:7}, run $GITHUB_RUN_ID"
+
+      - name: Upload Plan
+        uses: actions/upload-artifact@v7
+        with:
+          name: terraform-plan
+          path: |
+            tfplan
+            .terraform.lock.hcl
+          retention-days: 1
+
+  apply:
+    name: Terraform Apply
+    runs-on: ubuntu-24.04
+    needs: plan
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Configure AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v6.3.3
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+          mask-aws-account-id: true
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v4
+        with:
+          terraform_version: latest
+
+      - name: Download Plan
+        uses: actions/download-artifact@v7
+        with:
+          name: terraform-plan
+          path: .
+
+      - name: Terraform Init
+        env:
+          TF_STATE_BUCKET: ${{ secrets.TF_STATE_BUCKET }}
+        run: terraform init -input=false -backend-config="bucket=$TF_STATE_BUCKET"
+
+      - name: Terraform Apply
+        run: terraform apply -input=false -no-color tfplan
