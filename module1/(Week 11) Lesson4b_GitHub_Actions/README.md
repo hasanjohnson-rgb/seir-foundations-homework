@@ -15,8 +15,8 @@
 | Terraform Cert Sections 5–6 | Complete: code and evidence included |
 | AWS Terraform Section 4 | Complete: code and evidence included |
 | CI/CD interview and spotter work | Spotter check complete; group interview pending |
-| Maarek Sections 8 and 11 | Pending verification |
-| BAM 11 extra credit | BAM 11.9 and 11.10 complete |
+| Maarek Sections 8 and 11 | Completed quizzes; screenshots included |
+| BAM 11 extra credit | See the evidence and status table below |
 
 ## Existing Work
 
@@ -106,12 +106,32 @@ exercise and an AWS Terraform plan without redeploying EC2 resources.
 - [Successful three-job pipeline](https://github.com/hasanjohnson-rgb/wk11-yaml-THJ/actions/runs/52047092646)
 - No AWS resources created during either BAM.
 
+## BAM 11 Extra-Credit Evidence and Status
+
+The screenshots already captured are retained in [the BAM evidence folder](bam11/screenshots/). The following records distinguish completed technical work from outstanding review or exact evidence requirements.
+
+| BAM | Technical status | Evidence |
+|---|---|---|
+| 11.1 — Week 9 network pipeline | Deploy and destruction performed; final destruction completed in two stages | [Deploy](bam11/screenshots/BAM_11.1.jpg), [Destroy](bam11/screenshots/BAM_11.1_destroy.jpg) |
+| 11.2 — Terraform failures | Six local failure/recovery drills performed; VPC and subnets destroyed | [Six screenshots](bam11/screenshots/) |
+| 11.3 — Spotter triggers workflows | Spotter-dependent; pending | — |
+| 11.4 — GitHub approval gate | Spotter-dependent; pending | — |
+| 11.5 — Jira plan posting | Two automated Jira tickets created; lab VPC and temporary key removed | [Jira evidence](bam11/screenshots/BAM_11.5.jpg), [Repository](https://github.com/hasanjohnson-rgb/wk11-bam5-THJ) |
+| 11.6 — Slack control room | Apply approved, another apply rejected, investigation demonstrated, destroy approved; exact four-run sequence not fully evidenced | [Slack and GitHub screenshots](bam11/screenshots/), [Repository](https://github.com/hasanjohnson-rgb/wk11-bam6-THJ) |
+| 11.7 — OIDC | Main-branch login and deployment succeeded, non-main branch refused, IAM role and provider removed; evidence retained as separate images | [Deploy](bam11/screenshots/BAM_11.7_deploy.jpg), [Refused branch](bam11/screenshots/BAM_11.7_not_main.jpg), [Cleanup](bam11/screenshots/BAM_11.7_cleanup.jpg), [Repository](https://github.com/hasanjohnson-rgb/wk11-bam7-THJ) |
+| 11.8 — PR security scan | Red-to-green scan and review plan completed; spotter review, merge and final destroy pending | [Red](bam11/screenshots/BAM_11.8a.jpg), [Green PR](bam11/screenshots/BAM_11.8b_PR.jpg), [Plan](bam11/screenshots/BAM_11.8b_plan.jpg), [Pull request](https://github.com/hasanjohnson-rgb/wk11-bam8-THJ/pull/1) |
+| 11.9 — YAML food | Completed | [YAML](food.yml), [PASS](bam11/screenshots/yaml_food.jpg) |
+| 11.10 — YAML drills | Completed | [Drill notes](drills_THasanJohnson.md), [History](bam11/screenshots/yaml_history.jpg), [New job](bam11/screenshots/yaml_new_job.jpg) |
+| 11.11 — Pipeline drills | Four failed pipelines repaired, resources destroyed and temporary key removed | [Drill notes](drills_THasanJohnson.md), [History](bam11/screenshots/drills_history.jpg), [Cleanup](bam11/screenshots/drills_cleanup.jpg), [Repository](https://github.com/hasanjohnson-rgb/wk11-drills-THJ) |
+
+No additional optional drills are planned. BAM screenshots are retained as captured; some required composite filenames have not been assembled.
+
 ## Section 12 Evidence Checklist
 
 | Requirement | Evidence | Status |
 |---|---|---|
-| Maarek Section 8 quiz | screenshots/ | Pending |
-| Maarek Section 11 quiz | screenshots/ | Pending |
+| Maarek Section 8 quiz | [Quiz](screenshots/Maarek_Section8_quiz.jpg) | Complete |
+| Maarek Section 11 quiz | [Quiz](screenshots/Maarek_Section11_quiz.jpg) | Complete |
 | Terraform Cert Sections 5–6 | [Code and evidence](udemy/tf_cert/) | Complete |
 | AWS Terraform Section 4 | [Code and evidence](udemy/aws_tf/) | Complete |
 | Week 7 | [Archive](../%28Week%2007%29%20Lesson4_VPC/) | Technical evidence archived |
@@ -127,10 +147,9 @@ exercise and an AWS Terraform plan without redeploying EC2 resources.
 | Spotter outreach evidence | Not applicable | Not needed |
 
 - Spotter checked Run 01.
-- Group quiz questions: awaiting student documentation.
+- Group quiz: written preparation completed separately; group discussion and actual participant details pending.
 - Previously completed Terraform coursework preserved.
-- Remaining quizzes, group interviews, and required
-  reading/video confirmations are student-managed.
+- Group interviews and any required reading/video confirmations are student-managed.
 - S3 website destroyed; Terraform website state empty.
 - All seven pipeline VPC deletions verified.
 - Temporary Week 11 IAM access key deleted.
