@@ -1,0 +1,4 @@
+import {
+  to = aws_subnet.a
+  id = "subnet-0511c21908bedcc46"
+}

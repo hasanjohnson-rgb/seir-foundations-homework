@@ -1,0 +1,23 @@
+resource "aws_security_group" "a" {
+  name   = "wk11-bam2-sg-a"
+  vpc_id = aws_vpc.example.id
+
+  ingress {
+    from_port       = 443
+    to_port         = 443
+    protocol        = "tcp"
+    security_groups = [aws_security_group.b.id]
+  }
+}
+
+resource "aws_security_group" "b" {
+  name   = "wk11-bam2-sg-b"
+  vpc_id = aws_vpc.example.id
+
+  ingress {
+    from_port       = 443
+    to_port         = 443
+    protocol        = "tcp"
+    security_groups = [aws_security_group.a.id]
+  }
+}
