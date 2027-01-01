@@ -20,12 +20,24 @@ Initialed commit-history screenshot and overview sent.
 
 PART 2: MY GROUP
 
-To be completed by student after group interviews.
+Group members (as recorded): John Walker, Bacchus, Brent Johnson,
+Ben Taylor, MJ Bass, Daniel. Full names for Bacchus and Daniel have
+not yet been recorded.
 
-Group members:
-Session 1:
-Session 2:
-Questions covered:
+Session 1 | December 30, 2026, approximately 5:00 PM Pacific
+Attendees: T. Hasan Johnson, John Walker, Bacchus, Brent Johnson,
+MJ Bass, Daniel.
+Questions covered: Q1-Q12 (all 12).
+
+Session 2 | December 31, 2026, approximately 4:15 PM Pacific
+(in progress when screenshot was taken).
+Attendees: T. Hasan Johnson, Ben Taylor, MJ Bass.
+Questions covered: Reviewed the 12-question simplified CI/CD study
+guide and discussed the questions again.
+
+Questions covered across the group meetings: 12 of 12.
+Interviewer and actual follow-up details are recorded separately in
+cicd_interview_THasanJohnson.txt; unrecorded details are marked as such.
 
 PART 3: WHAT HAPPENED
 
@@ -47,4 +59,11 @@ I initially needed clarification about the spotter
 process. Reviewing the commit history and comparing
 verification requirements helped clarify the task.
 
-Group discussion reflections: Pending.
+Group discussion:
+We worked through all twelve CI/CD interview questions in the first
+meeting. During the second session, we used the simplified study
+guide as a shared reference and discussed the questions again.
+The study guide provided plain-language explanations of CI/CD,
+Terraform state, locking, artifacts, OIDC, and deployment approvals.
+I used ChatGPT as a study aid; the group discussions took place live.
+Actual per-question follow-up details have not yet been documented.
