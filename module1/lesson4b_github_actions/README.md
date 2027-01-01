@@ -14,7 +14,7 @@
 | S3 static website | Complete: built, tested, personalized, destroyed, documented |
 | Terraform Cert Sections 5–6 | Complete: code and evidence included |
 | AWS Terraform Section 4 | Complete: code and evidence included |
-| CI/CD interview and spotter work | Spotter check complete; group interview pending |
+| CI/CD interview and spotter work | Spotter check complete; two group meetings held; all 12 questions discussed; actual follow-up records pending |
 | Maarek Sections 8 and 11 | Completed quizzes; screenshots included |
 | BAM 11 extra credit | See the evidence and status table below |
 
@@ -59,7 +59,7 @@ Verified on December 24, 2026 (Pacific Time).
 - All 28 screenshot files accounted for.
 - Temporary GitHub Actions IAM access key deleted.
 - Terraform S3 state bucket preserved in eu-west-1.
-- Spotter check complete; group interview documentation pending.
+- Spotter check complete; both group interview meetings held; written responses recorded, follow-up records pending.
 
 ## S3 Static Website — Section 7
 
@@ -154,14 +154,15 @@ No additional optional drills are planned.
 | Seven pipelines | [Runs](runs/) | Complete |
 | Spotter verification | [Ben Tucker's screenshot](runs/run01/run01_spotter.jpg) | Complete |
 | Run evidence table | Above | Complete |
-| CI/CD interview | [Interview template](cicd_interview_THasanJohnson.txt) | Pending |
-| Spotter and group log | [Log](spotter_THasanJohnson.txt) | Spotter recorded; group pending |
+| CI/CD interview | [Written responses and session record](cicd_interview_THasanJohnson.txt) | Two meetings held; 12/12 questions discussed; follow-up and interviewer details pending |
+| Spotter and group log | [Log](spotter_THasanJohnson.txt) | Spotter and both group meetings recorded |
 | Spotter outreach evidence | Not applicable | Not needed |
 
 - Spotter checked Run 01.
-- Group quiz: written preparation completed separately; group discussion and actual participant details pending.
+- Group quiz: 12 of 12 questions covered during the first group interview, December 30, 2026, approximately 5:00 PM Pacific. The second group meeting took place December 31, approximately 4:15 PM Pacific, reviewing the study guide and discussing the questions again.
+- Written responses are in the interview file; actual follow-up questions and some interviewer details were not recorded and remain to be confirmed. The group meeting dates and participants appear in the spotter and group log.
 - Previously completed Terraform coursework preserved.
-- Group interviews and any required reading/video confirmations are student-managed.
+- Required reading/video completion is student-confirmed. Final interview credit depends on the actual interviewer and follow-up information required by Section 10.
 - S3 website destroyed; Terraform website state empty.
 - All seven pipeline VPC deletions verified.
 - Temporary Week 11 IAM access key deleted.
