@@ -159,7 +159,7 @@ No additional optional drills are planned.
 | Spotter outreach evidence | Not applicable | Not needed |
 
 - Spotter checked Run 01.
-- Group quiz: 12 of 12 questions covered during the first group interview, December 30, 2026, approximately 5:00 PM Pacific. The second group meeting took place December 31, approximately 4:15 PM Pacific, reviewing the study guide and discussing the questions again.
+- Group quiz: 12 of 12 questions covered during the first group interview, December 30, 2026, approximately 5:00 PM Pacific. The second group meeting took place December 31, starting at 4:00 PM Pacific, reviewing the study guide and discussing the questions again.
 - Written responses are in the interview file; actual follow-up questions and some interviewer details were not recorded and remain to be confirmed. The group meeting dates and participants appear in the spotter and group log.
 - Previously completed Terraform coursework preserved.
 - Required reading/video completion is student-confirmed. Final interview credit depends on the actual interviewer and follow-up information required by Section 10.
