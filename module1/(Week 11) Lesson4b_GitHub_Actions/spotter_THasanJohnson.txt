@@ -29,8 +29,7 @@ Attendees: T. Hasan Johnson, John Walker, Bacchus, Brent Johnson,
 MJ Bass, Daniel.
 Questions covered: Q1-Q12 (all 12).
 
-Session 2 | December 31, 2026, approximately 4:15 PM Pacific
-(in progress when screenshot was taken).
+Session 2 | December 31, 2026, 4:00 PM Pacific (start time).
 Attendees: T. Hasan Johnson, Ben Taylor, MJ Bass.
 Questions covered: Reviewed the 12-question simplified CI/CD study
 guide and discussed the questions again. The three attendees took
