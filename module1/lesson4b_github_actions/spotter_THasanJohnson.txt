@@ -33,7 +33,8 @@ Session 2 | December 31, 2026, approximately 4:15 PM Pacific
 (in progress when screenshot was taken).
 Attendees: T. Hasan Johnson, Ben Taylor, MJ Bass.
 Questions covered: Reviewed the 12-question simplified CI/CD study
-guide and discussed the questions again.
+guide and discussed the questions again. The three attendees took
+turns asking each question to the group and discussing responses.
 
 Questions covered across the group meetings: 12 of 12.
 Interviewer and actual follow-up details are recorded separately in
