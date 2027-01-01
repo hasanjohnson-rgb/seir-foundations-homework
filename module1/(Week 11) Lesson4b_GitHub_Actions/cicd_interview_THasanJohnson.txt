@@ -1,96 +1,102 @@
 CI/CD INTERVIEW QUIZ — Dr. T. Hasan Johnson
-STATUS: Awaiting student and group completion.
-My group:
+STATUS: Two group meetings held; 12 written responses; actual follow-up records and some interviewer details remain to be confirmed.
 
-Q1: Explain CI, continuous delivery, and GitOps.
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
+My group: John Walker, Bacchus, Brent Johnson, Ben Taylor, MJ Bass, Daniel (Bacchus and Daniel are recorded by the names supplied; full names not yet recorded).
 
-Q2: Explain workflow, event, job, step, and runner.
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
+Session 1: December 30, 2026, approximately 5:00 PM Pacific. Attendees: T. Hasan Johnson, John Walker, Bacchus, Brent Johnson, MJ Bass, Daniel. All 12 questions covered.
+Session 2: December 31, 2026, approximately 4:15 PM Pacific (in progress at that time). Attendees: T. Hasan Johnson, Ben Taylor, MJ Bass. Reviewed the simplified 12-question CI/CD study guide and discussed the questions again.
 
-Q3: Compare GitHub Actions and Jenkins.
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
+The answers below are from my interview preparation document and were developed with ChatGPT assistance. My group discussed all 12 questions in the first meeting and reviewed them again in the second. The actual follow-up questions have not yet been recorded; no practice follow-ups are represented as real interview questions. The per-question interviewer and attendance fields show only what was recorded, not an invented assignment of group members.
 
-Q4: How is the saved Terraform plan passed to apply?
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
-Doc link:
+Q1. What are continuous integration, continuous delivery, and GitOps? Where do you see each one in this week’s pipeline?
+Asked by: John Walker (recorded in session 1 notes)
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: Continuous Integration (CI) means developers regularly combine their code changes and have automated checks make sure everything works properly. Continuous Delivery (CD) means the code is tested and ready to deploy, although someone may still need to approve it before it goes live. GitOps means Git is the main source of truth for what our infrastructure should look like. Automation uses the code stored in Git to build or update the infrastructure. In our Week 11 lab, whenever we pushed code to the main branch, GitHub Actions automatically checked the Terraform code, created a plan, and applied it to AWS. Instead of manually building everything, we let the pipeline do the work based on our Terraform code.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/get-started/understand-github-actions.
 
-Q5: How does the pipeline authenticate with AWS?
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
-Doc link:
+Q2. Explain workflow, event, job, step, and runner, using your own terraform-apply.yml as the example.
+Asked by: Bacchus (recorded in session 1 notes)
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: A workflow is a set of automated instructions written in a YAML file, such as terraform-apply.yml. An event is what triggers the workflow, like pushing code to main or manually starting it. A job is a group of tasks that need to be completed, and a runner is the machine GitHub provides to carry out those tasks. A step is an individual task within a job. In our lab, Plan and Apply were jobs. Downloading the code, installing Terraform, running terraform plan, and uploading the saved plan were individual steps.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/get-started/understand-github-actions.
 
-Q6: What happens if the S3 backend is removed?
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
-Doc link:
+Q3. How is GitHub Actions different from Jenkins? Give one reason a company might pick each.
+Asked by: I was listed as the interviewer in session 1; group member who asked me has not been recorded.
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: GitHub Actions is built into GitHub, making it easy to automate tasks whenever code is pushed or a pull request is created. Jenkins is a separate automation tool that offers more customization but generally requires more setup and maintenance. A team might choose GitHub Actions because it's easier to set up and requires less maintenance. A company might choose Jenkins because it needs more control over its pipelines, wants to manage its own servers, or already has Jenkins in place.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions; https://www.jenkins.io/doc/.
 
-Q7: What happens when two teammates push concurrently?
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
-Doc link:
+Q4. The plan and apply jobs run on different machines. How does the plan get from one to the other? Why not run terraform apply -auto-approve instead?
+Asked by: I was listed as the interviewer in session 1; group member who asked me has not been recorded.
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: The Plan job saves Terraform's proposed changes and uploads them to GitHub as an artifact. The Apply job downloads that saved plan and carries out those exact changes instead of creating a new plan. This helps ensure that what gets built matches what was reviewed. However, if the Terraform state or AWS resources change in the meantime, the saved plan could become outdated. Running terraform apply -auto-approve without a saved plan would mean automatically approving a new plan without first reviewing the specific changes.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/tutorials/store-and-share-data.
+Doc link: https://docs.github.com/en/actions/tutorials/store-and-share-data
 
-Q8: How do you diagnose a failed pipeline?
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
-Doc link:
+Q5. How does the pipeline log in to AWS? Where is the key stored, who can see it, and what would you do if it leaked?
+Asked by: John Walker (recorded in session 1 notes)
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: In our Week 11 lab, GitHub Actions uses an AWS access key ID and a secret access key to connect to AWS. These are stored securely in GitHub Secrets instead of being written directly into our code. Authorized workflows can use these credentials, but their stored values aren't visible on the GitHub Secrets page. If an access key gets exposed, the first thing to do is deactivate or delete it in AWS IAM. Then check CloudTrail for suspicious activity and create a replacement key only if necessary. A better long-term solution is OIDC, which allows GitHub to connect to AWS using temporary credentials instead of permanent access keys.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions.
+Doc link: https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions
 
-Q9: How do you safely modify an unfamiliar workflow?
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
-Doc link:
+Q6. What would happen if you deleted the backend "s3" block and pushed twice?
+Asked by: I was listed as the interviewer in session 1; group member who asked me has not been recorded.
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: Without the S3 backend, Terraform would save its state file on the GitHub runner. The problem is that the runner is temporary and gets removed when the job finishes. The first push could create the VPC, but on the second push, Terraform might not know that the VPC already exists. It could try to create another one, resulting in duplicate resources or errors. Using S3 gives Terraform a permanent, shared place to store its state file and allows Terraform to lock the state so multiple operations don't interfere with each other.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://developer.hashicorp.com/terraform/language/backend/s3.
+Doc link: https://developer.hashicorp.com/terraform/language/backend/s3
 
-Q10: How does OIDC replace stored AWS credentials?
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
-Doc link:
+Q7. Two teammates push to main one minute apart. What could go wrong, and what two things can protect you?
+Asked by: John Walker (recorded in session 1 notes)
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: If two developers push changes around the same time, both pipelines could try to modify the same AWS infrastructure. Without coordination, they could interfere with each other or apply changes in the wrong order. Terraform's state locking prevents two operations from modifying the same state file at the same time. GitHub Actions concurrency settings can also make one workflow wait for another to finish. Together, these features reduce conflicts. However, the team must be careful not to cancel a deployment while Terraform is making changes to AWS.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency.
+Doc link: https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency
 
-Q11: Why pin GitHub Actions to a full commit SHA?
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
-Doc link:
+Q8. A pipeline is red. Walk me through how you find the cause. Use one of your own red runs as the example. If every run was green, use a groupmate’s.
+Asked by: I was listed as the interviewer in session 1; group member who asked me has not been recorded.
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: When a pipeline fails, I go to the GitHub Actions tab, find the first step that failed, and read the error message instead of guessing what went wrong. I then figure out whether the problem involves the workflow, credentials, Terraform code, state, or AWS itself. For example, during our Week 11 Jira assignment, the pipeline failed when it tried to send a Terraform plan to Jira. I discovered that my Jira API token had expired. After replacing the token and rerunning the workflow, the pipeline went green and successfully created the Jira ticket. That confirmed the problem was fixed.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/how-tos/monitor-workflows/using-workflow-run-logs.
+Doc link: https://docs.github.com/en/actions/how-tos/monitor-workflows/using-workflow-run-logs
 
-Q12: Design a dev, staging, and production pipeline.
-Asked by:
-Also there:
-Follow-up question I got:
-Answer:
-Sources:
-Doc link:
+Q9. You need to add a step to a production workflow that you didn’t write. How do you work out what the file does, and how do you test your change without breaking the deploy?
+Asked by: John Walker (recorded in session 1 notes)
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: First, I read through the workflow to understand what triggers it, what permissions it has, how the jobs depend on each other, and which steps actually make changes to AWS. I then review the scripts and actions it uses. Rather than changing everything at once, I make a small change on a separate branch and submit a pull request for review. I check the formatting, look for errors, and test the proposed changes without deploying them to production. Before approving a production deployment, an authorized reviewer should understand what will change and have a plan for undoing those changes if something goes wrong.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax.
+Doc link: https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
+
+Q10. Security: replace the stored AWS keys with OIDC. How does AWS decide whether to trust a job? What happens if the trust policy is too loose?
+Asked by: I was listed as the interviewer in session 1; group member who asked me has not been recorded.
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: GitHub Actions uses OIDC to request a temporary digital token that tells AWS where the request is coming from. AWS checks that token against an IAM role's trust policy to decide whether to grant access. The trust policy should only allow specific repositories, branches, or approved environments to connect. If the policy is too broad, an unauthorized workflow could gain access to AWS. By limiting who can assume the role and what permissions it has, GitHub Actions can securely connect to AWS using temporary credentials without storing permanent AWS access keys in GitHub Secrets.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws.
+Doc link: https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws
+
+Q11. Supply chain: your workflow uses actions/checkout@v7. Who controls what that tag points to? How would you make sure the code you run tomorrow is the code you reviewed today, and what does that cost you?
+Asked by: John Walker (recorded in session 1 notes)
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: A version tag, like actions/checkout@v7, can be changed by the people who maintain the action. This means the code behind that tag could change over time. Using the full commit SHA locks the workflow to a specific version of the code that I've reviewed. This makes the pipeline more reliable and reduces security risks. The downside is that I won't automatically receive security fixes or new features. I would need to review and approve updates regularly while keeping the workflow's permissions limited to what it actually needs.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/reference/security/secure-use.
+Doc link: https://docs.github.com/en/actions/reference/security/secure-use
+
+Q12. Design: a company has dev, staging, and prod, and prod needs a human’s approval. Design the pipeline. Where does each environment’s state live, who can approve, and what happens if nobody answers?
+Asked by: I was listed as the interviewer in session 1; group member who asked me has not been recorded.
+Also there: Session attendees listed above; per-question participants not separately recorded.
+Follow-up question I got: Not yet recorded from the actual discussion.
+Answer: I would keep development, staging, and production separate, giving each environment its own Terraform state file and IAM permissions. That way, changes made in one environment won't accidentally affect another. Pull requests would automatically check the code and generate a Terraform plan. Once merged, the changes would be deployed to development, tested in staging, and finally moved to production. Production would require approval from an authorized reviewer before anything could be deployed. If nobody approves, nothing gets deployed. I would also keep records of the Terraform plans and deployments and have a process for reversing changes if something goes wrong.
+Sources: Week 11 lab; group discussion; ChatGPT-assisted interview preparation and simplified study guide; https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments.
+Doc link: https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments
